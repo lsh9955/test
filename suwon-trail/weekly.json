@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-07T11:03:19+09:00",
+  "generatedAt": "2026-12-14T18:08:31+09:00",
   "refreshSchedule": "매주 월요일 05:40 KST 자동 갱신",
   "source": {
     "name": "Open-Meteo Forecast API",
@@ -13,8 +13,8 @@
     "note": "앱의 안전 경고는 예보값 기반 보조 정보입니다. 기상특보·산불·입산통제는 출발 직전에 공식 정보를 다시 확인하세요."
   },
   "weekend": {
-    "saturday": "2026-12-12",
-    "sunday": "2026-12-13"
+    "saturday": "2026-12-19",
+    "sunday": "2026-12-20"
   },
   "recommendations": [
     {
@@ -36,7 +36,7 @@
       "gpxUrl": null,
       "mapQuery": "광교산 형제봉 왕복 수원·광교",
       "verificationDate": null,
-      "bestDay": "2026-12-12",
+      "bestDay": "2026-12-19",
       "bestScore": 100,
       "bestAdvice": "적극 추천",
       "bestReasons": [
@@ -45,19 +45,19 @@
       ],
       "weather": [
         {
-          "date": "2026-12-12",
+          "date": "2026-12-19",
           "weatherCode": 3,
           "weatherLabel": "흐림",
-          "tempMaxC": 6.9,
-          "tempMinC": -1.5,
-          "apparentMaxC": 3.8,
+          "tempMaxC": -0.9,
+          "tempMinC": -6.9,
+          "apparentMaxC": -5.9,
           "precipitationMm": 0.0,
-          "precipitationProbabilityPct": 2,
-          "windKph": 9.6,
-          "gustKph": 21.6,
+          "precipitationProbabilityPct": 7,
+          "windKph": 10.7,
+          "gustKph": 28.8,
           "uvIndex": 2.4,
-          "sunrise": "07:35",
-          "sunset": "17:14",
+          "sunrise": "07:40",
+          "sunset": "17:16",
           "score": 100,
           "reasons": [
             "강수 부담 적음",
@@ -71,38 +71,38 @@
               "예보상 큰 위험요소 없음"
             ],
             "recommendedStart": "06:30",
-            "sunset": "17:14",
+            "sunset": "17:16",
             "officialCheckRequired": true
           }
         },
         {
-          "date": "2026-12-13",
-          "weatherCode": 3,
-          "weatherLabel": "흐림",
-          "tempMaxC": 3.1,
-          "tempMinC": -4.3,
+          "date": "2026-12-20",
+          "weatherCode": 73,
+          "weatherLabel": "눈",
+          "tempMaxC": 3.2,
+          "tempMinC": -6.1,
           "apparentMaxC": -1.4,
-          "precipitationMm": 0.0,
-          "precipitationProbabilityPct": 2,
-          "windKph": 11.2,
-          "gustKph": 25.6,
-          "uvIndex": 1.3,
-          "sunrise": "07:36",
-          "sunset": "17:14",
-          "score": 100,
+          "precipitationMm": 5.2,
+          "precipitationProbabilityPct": 65,
+          "windKph": 8.3,
+          "gustKph": 22.3,
+          "uvIndex": 2.1,
+          "sunrise": "07:41",
+          "sunset": "17:17",
+          "score": 62,
           "reasons": [
-            "강수 부담 적음",
+            "비 가능성 높음",
             "바람 무난"
           ],
-          "advice": "적극 추천",
+          "advice": "조건부 추천",
           "safety": {
-            "level": "양호",
-            "levelCode": 0,
+            "level": "경계",
+            "levelCode": 2,
             "flags": [
-              "예보상 큰 위험요소 없음"
+              "젖은 노면 주의"
             ],
             "recommendedStart": "06:30",
-            "sunset": "17:14",
+            "sunset": "17:17",
             "officialCheckRequired": true
           }
         }
@@ -110,465 +110,15 @@
       "rank": 1,
       "hourly": [
         {
-          "time": "2026-12-12T05:00",
-          "tempC": -0.8,
-          "apparentTempC": -3.7,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 2,
-          "windKph": 3.4,
-          "gustKph": 9.0,
-          "humidityPct": 96,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-12T06:00",
-          "tempC": -0.7,
-          "apparentTempC": -3.6,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 2,
-          "windKph": 3.8,
-          "gustKph": 8.3,
-          "humidityPct": 96,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-12T07:00",
-          "tempC": -0.6,
-          "apparentTempC": -3.4,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 3,
-          "windKph": 3.7,
-          "gustKph": 8.6,
-          "humidityPct": 95,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-12T08:00",
-          "tempC": -0.4,
-          "apparentTempC": -3.2,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 3,
-          "windKph": 3.3,
-          "gustKph": 9.7,
-          "humidityPct": 94,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-12T09:00",
-          "tempC": 0.3,
-          "apparentTempC": -2.5,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 2,
-          "windKph": 3.2,
-          "gustKph": 11.2,
-          "humidityPct": 89,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-12T10:00",
-          "tempC": 2.0,
-          "apparentTempC": -0.8,
-          "precipitationProbabilityPct": 1,
-          "precipitationMm": 0.0,
-          "weatherCode": 2,
-          "windKph": 3.2,
-          "gustKph": 13.3,
-          "humidityPct": 81,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-12T11:00",
-          "tempC": 4.1,
-          "apparentTempC": 1.2,
-          "precipitationProbabilityPct": 2,
-          "precipitationMm": 0.0,
-          "weatherCode": 1,
-          "windKph": 4.2,
-          "gustKph": 15.5,
-          "humidityPct": 71,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-12T12:00",
-          "tempC": 5.7,
-          "apparentTempC": 2.7,
-          "precipitationProbabilityPct": 2,
-          "precipitationMm": 0.0,
-          "weatherCode": 0,
-          "windKph": 5.3,
-          "gustKph": 17.6,
-          "humidityPct": 64,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-12T13:00",
-          "tempC": 6.6,
-          "apparentTempC": 3.5,
-          "precipitationProbabilityPct": 2,
-          "precipitationMm": 0.0,
-          "weatherCode": 0,
-          "windKph": 6.2,
-          "gustKph": 19.4,
-          "humidityPct": 61,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-12T14:00",
-          "tempC": 7.0,
-          "apparentTempC": 3.8,
-          "precipitationProbabilityPct": 1,
-          "precipitationMm": 0.0,
-          "weatherCode": 0,
-          "windKph": 6.8,
-          "gustKph": 20.9,
-          "humidityPct": 60,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-12T15:00",
-          "tempC": 6.8,
-          "apparentTempC": 3.5,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 0,
-          "windKph": 7.6,
-          "gustKph": 21.6,
-          "humidityPct": 61,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-12T16:00",
-          "tempC": 5.5,
-          "apparentTempC": 2.1,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 0,
-          "windKph": 8.5,
-          "gustKph": 21.6,
-          "humidityPct": 68,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-12T17:00",
-          "tempC": 3.7,
-          "apparentTempC": 0.2,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 0,
-          "windKph": 9.4,
-          "gustKph": 21.2,
-          "humidityPct": 78,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-12T18:00",
-          "tempC": 2.1,
-          "apparentTempC": -1.4,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 0,
-          "windKph": 9.6,
-          "gustKph": 20.9,
-          "humidityPct": 88,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-12T19:00",
-          "tempC": 1.3,
-          "apparentTempC": -2.1,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 1,
-          "windKph": 7.9,
-          "gustKph": 20.5,
-          "humidityPct": 90,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-12T20:00",
-          "tempC": 0.7,
-          "apparentTempC": -2.4,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 2,
-          "windKph": 5.5,
-          "gustKph": 20.2,
-          "humidityPct": 89,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-13T05:00",
-          "tempC": -1.6,
-          "apparentTempC": -5.1,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 3,
-          "windKph": 7.1,
-          "gustKph": 15.5,
-          "humidityPct": 93,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-13T06:00",
-          "tempC": -1.6,
-          "apparentTempC": -5.2,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 3,
-          "windKph": 7.1,
-          "gustKph": 16.2,
-          "humidityPct": 92,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-13T07:00",
-          "tempC": -1.5,
-          "apparentTempC": -5.1,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 3,
-          "windKph": 7.2,
-          "gustKph": 17.3,
-          "humidityPct": 91,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-13T08:00",
-          "tempC": -1.4,
-          "apparentTempC": -5.0,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 3,
-          "windKph": 7.2,
-          "gustKph": 18.0,
-          "humidityPct": 88,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-13T09:00",
-          "tempC": -1.1,
-          "apparentTempC": -4.8,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 3,
-          "windKph": 7.3,
-          "gustKph": 19.1,
-          "humidityPct": 83,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-13T10:00",
-          "tempC": -0.5,
-          "apparentTempC": -4.3,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 3,
-          "windKph": 7.6,
-          "gustKph": 20.2,
-          "humidityPct": 76,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-13T11:00",
-          "tempC": 0.3,
-          "apparentTempC": -3.7,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 3,
-          "windKph": 7.8,
-          "gustKph": 21.2,
-          "humidityPct": 68,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-13T12:00",
-          "tempC": 1.2,
-          "apparentTempC": -2.9,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 3,
-          "windKph": 8.0,
-          "gustKph": 22.3,
-          "humidityPct": 59,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-13T13:00",
-          "tempC": 2.0,
-          "apparentTempC": -2.2,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 3,
-          "windKph": 8.3,
-          "gustKph": 23.4,
-          "humidityPct": 51,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-13T14:00",
-          "tempC": 2.7,
-          "apparentTempC": -1.6,
+          "time": "2026-12-19T05:00",
+          "tempC": -6.5,
+          "apparentTempC": -11.3,
           "precipitationProbabilityPct": 0,
           "precipitationMm": 0.0,
           "weatherCode": 3,
           "windKph": 8.6,
-          "gustKph": 24.1,
-          "humidityPct": 46,
+          "gustKph": 21.6,
+          "humidityPct": 54,
           "risk": {
             "levelCode": 0,
             "level": "양호",
@@ -578,15 +128,15 @@
           }
         },
         {
-          "time": "2026-12-13T15:00",
-          "tempC": 3.0,
-          "apparentTempC": -1.4,
+          "time": "2026-12-19T06:00",
+          "tempC": -6.7,
+          "apparentTempC": -11.5,
           "precipitationProbabilityPct": 0,
           "precipitationMm": 0.0,
           "weatherCode": 3,
-          "windKph": 9.0,
-          "gustKph": 24.8,
-          "humidityPct": 43,
+          "windKph": 8.6,
+          "gustKph": 21.2,
+          "humidityPct": 55,
           "risk": {
             "levelCode": 0,
             "level": "양호",
@@ -596,15 +146,15 @@
           }
         },
         {
-          "time": "2026-12-13T16:00",
-          "tempC": 3.0,
-          "apparentTempC": -1.5,
+          "time": "2026-12-19T07:00",
+          "tempC": -6.7,
+          "apparentTempC": -11.5,
           "precipitationProbabilityPct": 0,
           "precipitationMm": 0.0,
           "weatherCode": 3,
-          "windKph": 9.3,
-          "gustKph": 25.2,
-          "humidityPct": 43,
+          "windKph": 8.4,
+          "gustKph": 20.9,
+          "humidityPct": 53,
           "risk": {
             "levelCode": 0,
             "level": "양호",
@@ -614,50 +164,14 @@
           }
         },
         {
-          "time": "2026-12-13T17:00",
-          "tempC": 2.6,
-          "apparentTempC": -1.9,
-          "precipitationProbabilityPct": 1,
+          "time": "2026-12-19T08:00",
+          "tempC": -6.4,
+          "apparentTempC": -11.2,
+          "precipitationProbabilityPct": 0,
           "precipitationMm": 0.0,
           "weatherCode": 3,
-          "windKph": 9.7,
-          "gustKph": 25.6,
-          "humidityPct": 44,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-13T18:00",
-          "tempC": 2.1,
-          "apparentTempC": -2.5,
-          "precipitationProbabilityPct": 1,
-          "precipitationMm": 0.0,
-          "weatherCode": 3,
-          "windKph": 10.1,
-          "gustKph": 25.6,
-          "humidityPct": 46,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-13T19:00",
-          "tempC": 1.4,
-          "apparentTempC": -3.2,
-          "precipitationProbabilityPct": 1,
-          "precipitationMm": 0.0,
-          "weatherCode": 3,
-          "windKph": 10.5,
-          "gustKph": 25.2,
+          "windKph": 8.2,
+          "gustKph": 20.2,
           "humidityPct": 49,
           "risk": {
             "levelCode": 0,
@@ -668,20 +182,506 @@
           }
         },
         {
-          "time": "2026-12-13T20:00",
-          "tempC": 0.7,
-          "apparentTempC": -4.0,
-          "precipitationProbabilityPct": 2,
+          "time": "2026-12-19T09:00",
+          "tempC": -5.8,
+          "apparentTempC": -10.6,
+          "precipitationProbabilityPct": 0,
           "precipitationMm": 0.0,
           "weatherCode": 3,
-          "windKph": 11.0,
-          "gustKph": 25.2,
-          "humidityPct": 53,
+          "windKph": 7.9,
+          "gustKph": 20.5,
+          "humidityPct": 46,
           "risk": {
             "levelCode": 0,
             "level": "양호",
             "flags": [
               "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-19T10:00",
+          "tempC": -4.8,
+          "apparentTempC": -9.7,
+          "precipitationProbabilityPct": 0,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 8.2,
+          "gustKph": 21.6,
+          "humidityPct": 42,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-19T11:00",
+          "tempC": -3.6,
+          "apparentTempC": -8.5,
+          "precipitationProbabilityPct": 0,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 8.6,
+          "gustKph": 23.4,
+          "humidityPct": 39,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-19T12:00",
+          "tempC": -2.5,
+          "apparentTempC": -7.5,
+          "precipitationProbabilityPct": 0,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 9.0,
+          "gustKph": 24.8,
+          "humidityPct": 37,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-19T13:00",
+          "tempC": -1.8,
+          "apparentTempC": -6.7,
+          "precipitationProbabilityPct": 0,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 9.4,
+          "gustKph": 25.9,
+          "humidityPct": 36,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-19T14:00",
+          "tempC": -1.2,
+          "apparentTempC": -6.2,
+          "precipitationProbabilityPct": 0,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 9.7,
+          "gustKph": 26.3,
+          "humidityPct": 36,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-19T15:00",
+          "tempC": -0.9,
+          "apparentTempC": -5.9,
+          "precipitationProbabilityPct": 0,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 10.0,
+          "gustKph": 26.6,
+          "humidityPct": 36,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-19T16:00",
+          "tempC": -1.1,
+          "apparentTempC": -6.2,
+          "precipitationProbabilityPct": 1,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 10.3,
+          "gustKph": 26.3,
+          "humidityPct": 37,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-19T17:00",
+          "tempC": -1.7,
+          "apparentTempC": -6.8,
+          "precipitationProbabilityPct": 1,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 10.6,
+          "gustKph": 25.6,
+          "humidityPct": 38,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-19T18:00",
+          "tempC": -2.2,
+          "apparentTempC": -7.3,
+          "precipitationProbabilityPct": 2,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 10.7,
+          "gustKph": 24.8,
+          "humidityPct": 39,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-19T19:00",
+          "tempC": -2.6,
+          "apparentTempC": -7.7,
+          "precipitationProbabilityPct": 2,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 10.5,
+          "gustKph": 24.5,
+          "humidityPct": 40,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-19T20:00",
+          "tempC": -3.0,
+          "apparentTempC": -8.1,
+          "precipitationProbabilityPct": 2,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 10.1,
+          "gustKph": 24.5,
+          "humidityPct": 40,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-20T05:00",
+          "tempC": -6.1,
+          "apparentTempC": -10.4,
+          "precipitationProbabilityPct": 8,
+          "precipitationMm": 0.0,
+          "weatherCode": 0,
+          "windKph": 6.5,
+          "gustKph": 15.8,
+          "humidityPct": 66,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-20T06:00",
+          "tempC": -6.0,
+          "apparentTempC": -10.3,
+          "precipitationProbabilityPct": 11,
+          "precipitationMm": 0.0,
+          "weatherCode": 0,
+          "windKph": 6.5,
+          "gustKph": 15.1,
+          "humidityPct": 68,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-20T07:00",
+          "tempC": -3.8,
+          "apparentTempC": -8.1,
+          "precipitationProbabilityPct": 13,
+          "precipitationMm": 0.0,
+          "weatherCode": 2,
+          "windKph": 7.3,
+          "gustKph": 16.2,
+          "humidityPct": 60,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-20T08:00",
+          "tempC": -3.1,
+          "apparentTempC": -7.4,
+          "precipitationProbabilityPct": 15,
+          "precipitationMm": 0.0,
+          "weatherCode": 2,
+          "windKph": 7.3,
+          "gustKph": 16.2,
+          "humidityPct": 60,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-20T09:00",
+          "tempC": -2.4,
+          "apparentTempC": -6.7,
+          "precipitationProbabilityPct": 18,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 7.2,
+          "gustKph": 16.2,
+          "humidityPct": 60,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-20T10:00",
+          "tempC": -1.7,
+          "apparentTempC": -5.8,
+          "precipitationProbabilityPct": 23,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 6.8,
+          "gustKph": 16.6,
+          "humidityPct": 59,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-20T11:00",
+          "tempC": -0.7,
+          "apparentTempC": -4.7,
+          "precipitationProbabilityPct": 28,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 6.2,
+          "gustKph": 17.6,
+          "humidityPct": 58,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-20T12:00",
+          "tempC": 0.3,
+          "apparentTempC": -3.6,
+          "precipitationProbabilityPct": 34,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 5.8,
+          "gustKph": 18.7,
+          "humidityPct": 57,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-20T13:00",
+          "tempC": 1.2,
+          "apparentTempC": -2.6,
+          "precipitationProbabilityPct": 40,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 5.5,
+          "gustKph": 19.4,
+          "humidityPct": 57,
+          "risk": {
+            "levelCode": 1,
+            "level": "주의",
+            "flags": [
+              "비 가능성"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-20T14:00",
+          "tempC": 1.8,
+          "apparentTempC": -1.9,
+          "precipitationProbabilityPct": 46,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 5.5,
+          "gustKph": 20.2,
+          "humidityPct": 57,
+          "risk": {
+            "levelCode": 1,
+            "level": "주의",
+            "flags": [
+              "비 가능성"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-20T15:00",
+          "tempC": 2.2,
+          "apparentTempC": -1.4,
+          "precipitationProbabilityPct": 51,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 5.6,
+          "gustKph": 20.5,
+          "humidityPct": 59,
+          "risk": {
+            "levelCode": 1,
+            "level": "주의",
+            "flags": [
+              "비 가능성"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-20T16:00",
+          "tempC": 2.1,
+          "apparentTempC": -1.5,
+          "precipitationProbabilityPct": 54,
+          "precipitationMm": 0.5,
+          "weatherCode": 53,
+          "windKph": 5.6,
+          "gustKph": 20.2,
+          "humidityPct": 63,
+          "risk": {
+            "levelCode": 1,
+            "level": "주의",
+            "flags": [
+              "비 가능성"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-20T17:00",
+          "tempC": 1.6,
+          "apparentTempC": -1.9,
+          "precipitationProbabilityPct": 57,
+          "precipitationMm": 0.5,
+          "weatherCode": 53,
+          "windKph": 5.9,
+          "gustKph": 19.4,
+          "humidityPct": 68,
+          "risk": {
+            "levelCode": 1,
+            "level": "주의",
+            "flags": [
+              "비 가능성"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-20T18:00",
+          "tempC": 0.9,
+          "apparentTempC": -2.6,
+          "precipitationProbabilityPct": 59,
+          "precipitationMm": 0.5,
+          "weatherCode": 53,
+          "windKph": 6.0,
+          "gustKph": 18.4,
+          "humidityPct": 76,
+          "risk": {
+            "levelCode": 1,
+            "level": "주의",
+            "flags": [
+              "비 가능성"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-20T19:00",
+          "tempC": 0.1,
+          "apparentTempC": -3.3,
+          "precipitationProbabilityPct": 61,
+          "precipitationMm": 0.5,
+          "weatherCode": 53,
+          "windKph": 6.2,
+          "gustKph": 16.9,
+          "humidityPct": 84,
+          "risk": {
+            "levelCode": 1,
+            "level": "주의",
+            "flags": [
+              "비 가능성"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-20T20:00",
+          "tempC": -0.5,
+          "apparentTempC": -3.9,
+          "precipitationProbabilityPct": 62,
+          "precipitationMm": 0.5,
+          "weatherCode": 73,
+          "windKph": 6.5,
+          "gustKph": 16.2,
+          "humidityPct": 92,
+          "risk": {
+            "levelCode": 1,
+            "level": "주의",
+            "flags": [
+              "비 가능성"
             ]
           }
         }
@@ -706,61 +706,28 @@
       "gpxUrl": null,
       "mapQuery": "칠보산 능선 순환 수원·화성",
       "verificationDate": null,
-      "bestDay": "2026-12-12",
+      "bestDay": "2026-12-19",
       "bestScore": 100,
       "bestAdvice": "적극 추천",
       "bestReasons": [
         "강수 부담 적음",
-        "바람 무난",
-        "운동하기 좋은 기온"
+        "바람 무난"
       ],
       "weather": [
         {
-          "date": "2026-12-12",
+          "date": "2026-12-19",
           "weatherCode": 3,
           "weatherLabel": "흐림",
-          "tempMaxC": 8.4,
-          "tempMinC": -0.4,
-          "apparentMaxC": 4.9,
+          "tempMaxC": 0.9,
+          "tempMinC": -5.7,
+          "apparentMaxC": -4.0,
           "precipitationMm": 0.0,
-          "precipitationProbabilityPct": 2,
-          "windKph": 10.7,
+          "precipitationProbabilityPct": 7,
+          "windKph": 10.2,
           "gustKph": 25.6,
           "uvIndex": 2.4,
-          "sunrise": "07:36",
-          "sunset": "17:15",
-          "score": 100,
-          "reasons": [
-            "강수 부담 적음",
-            "바람 무난",
-            "운동하기 좋은 기온"
-          ],
-          "advice": "적극 추천",
-          "safety": {
-            "level": "양호",
-            "levelCode": 0,
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ],
-            "recommendedStart": "06:30",
-            "sunset": "17:15",
-            "officialCheckRequired": true
-          }
-        },
-        {
-          "date": "2026-12-13",
-          "weatherCode": 3,
-          "weatherLabel": "흐림",
-          "tempMaxC": 5.1,
-          "tempMinC": -2.6,
-          "apparentMaxC": 0.5,
-          "precipitationMm": 0.0,
-          "precipitationProbabilityPct": 2,
-          "windKph": 12.2,
-          "gustKph": 26.3,
-          "uvIndex": 1.4,
-          "sunrise": "07:37",
-          "sunset": "17:15",
+          "sunrise": "07:41",
+          "sunset": "17:17",
           "score": 100,
           "reasons": [
             "강수 부담 적음",
@@ -774,7 +741,38 @@
               "예보상 큰 위험요소 없음"
             ],
             "recommendedStart": "06:30",
-            "sunset": "17:15",
+            "sunset": "17:17",
+            "officialCheckRequired": true
+          }
+        },
+        {
+          "date": "2026-12-20",
+          "weatherCode": 73,
+          "weatherLabel": "눈",
+          "tempMaxC": 5.1,
+          "tempMinC": -4.8,
+          "apparentMaxC": -0.2,
+          "precipitationMm": 6.2,
+          "precipitationProbabilityPct": 65,
+          "windKph": 9.8,
+          "gustKph": 20.2,
+          "uvIndex": 2.1,
+          "sunrise": "07:41",
+          "sunset": "17:17",
+          "score": 63,
+          "reasons": [
+            "비 가능성 높음",
+            "바람 무난"
+          ],
+          "advice": "조건부 추천",
+          "safety": {
+            "level": "경계",
+            "levelCode": 2,
+            "flags": [
+              "젖은 노면 주의"
+            ],
+            "recommendedStart": "06:30",
+            "sunset": "17:17",
             "officialCheckRequired": true
           }
         }
@@ -782,375 +780,15 @@
       "rank": 2,
       "hourly": [
         {
-          "time": "2026-12-12T05:00",
-          "tempC": -0.3,
-          "apparentTempC": -3.4,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 1,
-          "windKph": 6.0,
-          "gustKph": 12.6,
-          "humidityPct": 97,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-12T06:00",
-          "tempC": -0.3,
-          "apparentTempC": -3.5,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 1,
-          "windKph": 6.5,
-          "gustKph": 13.3,
-          "humidityPct": 97,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-12T07:00",
-          "tempC": -0.1,
-          "apparentTempC": -3.2,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 1,
-          "windKph": 6.2,
-          "gustKph": 13.3,
-          "humidityPct": 97,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-12T08:00",
-          "tempC": 0.4,
-          "apparentTempC": -2.7,
+          "time": "2026-12-19T05:00",
+          "tempC": -5.1,
+          "apparentTempC": -9.5,
           "precipitationProbabilityPct": 0,
           "precipitationMm": 0.0,
           "weatherCode": 3,
-          "windKph": 5.9,
-          "gustKph": 13.3,
-          "humidityPct": 96,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-12T09:00",
-          "tempC": 1.3,
-          "apparentTempC": -1.6,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 3,
-          "windKph": 5.6,
-          "gustKph": 14.0,
-          "humidityPct": 91,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-12T10:00",
-          "tempC": 3.2,
-          "apparentTempC": 0.3,
-          "precipitationProbabilityPct": 1,
-          "precipitationMm": 0.0,
-          "weatherCode": 2,
-          "windKph": 5.8,
-          "gustKph": 15.8,
-          "humidityPct": 82,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-12T11:00",
-          "tempC": 5.4,
-          "apparentTempC": 2.5,
-          "precipitationProbabilityPct": 2,
-          "precipitationMm": 0.0,
-          "weatherCode": 1,
-          "windKph": 6.4,
-          "gustKph": 18.4,
-          "humidityPct": 73,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-12T12:00",
-          "tempC": 7.2,
-          "apparentTempC": 4.2,
-          "precipitationProbabilityPct": 2,
-          "precipitationMm": 0.0,
-          "weatherCode": 0,
-          "windKph": 7.2,
-          "gustKph": 20.5,
-          "humidityPct": 67,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-12T13:00",
-          "tempC": 8.0,
-          "apparentTempC": 4.8,
-          "precipitationProbabilityPct": 2,
-          "precipitationMm": 0.0,
-          "weatherCode": 0,
-          "windKph": 8.5,
-          "gustKph": 22.3,
-          "humidityPct": 64,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-12T14:00",
-          "tempC": 8.2,
-          "apparentTempC": 4.9,
-          "precipitationProbabilityPct": 1,
-          "precipitationMm": 0.0,
-          "weatherCode": 0,
-          "windKph": 10.0,
-          "gustKph": 23.4,
-          "humidityPct": 64,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-12T15:00",
-          "tempC": 7.9,
-          "apparentTempC": 4.5,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 1,
-          "windKph": 10.7,
-          "gustKph": 24.5,
-          "humidityPct": 66,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-12T16:00",
-          "tempC": 6.6,
-          "apparentTempC": 3.3,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 1,
-          "windKph": 10.1,
-          "gustKph": 25.2,
-          "humidityPct": 71,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-12T17:00",
-          "tempC": 4.8,
-          "apparentTempC": 1.6,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 0,
-          "windKph": 8.8,
-          "gustKph": 25.6,
-          "humidityPct": 79,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-12T18:00",
-          "tempC": 3.2,
-          "apparentTempC": 0.2,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 0,
-          "windKph": 7.5,
-          "gustKph": 24.5,
-          "humidityPct": 87,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-12T19:00",
-          "tempC": 2.4,
-          "apparentTempC": -0.6,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 1,
-          "windKph": 6.3,
-          "gustKph": 21.2,
-          "humidityPct": 90,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-12T20:00",
-          "tempC": 1.9,
-          "apparentTempC": -1.0,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 2,
-          "windKph": 6.1,
-          "gustKph": 16.9,
-          "humidityPct": 90,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-13T05:00",
-          "tempC": 0.0,
-          "apparentTempC": -3.6,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 3,
-          "windKph": 8.8,
-          "gustKph": 16.6,
-          "humidityPct": 89,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-13T06:00",
-          "tempC": 0.1,
-          "apparentTempC": -3.5,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 3,
-          "windKph": 8.5,
-          "gustKph": 16.6,
-          "humidityPct": 89,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-13T07:00",
-          "tempC": 0.2,
-          "apparentTempC": -3.4,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 3,
-          "windKph": 8.3,
-          "gustKph": 16.6,
-          "humidityPct": 87,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-13T08:00",
-          "tempC": 0.4,
-          "apparentTempC": -3.2,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 3,
-          "windKph": 8.1,
-          "gustKph": 16.6,
-          "humidityPct": 85,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-13T09:00",
-          "tempC": 0.7,
-          "apparentTempC": -2.9,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 3,
-          "windKph": 8.1,
+          "windKph": 6.9,
           "gustKph": 17.3,
-          "humidityPct": 81,
+          "humidityPct": 57,
           "risk": {
             "levelCode": 0,
             "level": "양호",
@@ -1160,15 +798,15 @@
           }
         },
         {
-          "time": "2026-12-13T10:00",
-          "tempC": 1.3,
-          "apparentTempC": -2.4,
+          "time": "2026-12-19T06:00",
+          "tempC": -5.4,
+          "apparentTempC": -9.7,
           "precipitationProbabilityPct": 0,
           "precipitationMm": 0.0,
           "weatherCode": 3,
-          "windKph": 8.2,
-          "gustKph": 18.4,
-          "humidityPct": 75,
+          "windKph": 6.4,
+          "gustKph": 16.6,
+          "humidityPct": 58,
           "risk": {
             "levelCode": 0,
             "level": "양호",
@@ -1178,15 +816,15 @@
           }
         },
         {
-          "time": "2026-12-13T11:00",
-          "tempC": 2.1,
-          "apparentTempC": -1.7,
+          "time": "2026-12-19T07:00",
+          "tempC": -5.3,
+          "apparentTempC": -9.6,
           "precipitationProbabilityPct": 0,
           "precipitationMm": 0.0,
           "weatherCode": 3,
-          "windKph": 8.5,
-          "gustKph": 20.2,
-          "humidityPct": 67,
+          "windKph": 6.4,
+          "gustKph": 16.2,
+          "humidityPct": 56,
           "risk": {
             "levelCode": 0,
             "level": "양호",
@@ -1196,32 +834,14 @@
           }
         },
         {
-          "time": "2026-12-13T12:00",
-          "tempC": 3.0,
-          "apparentTempC": -1.0,
+          "time": "2026-12-19T08:00",
+          "tempC": -4.9,
+          "apparentTempC": -9.3,
           "precipitationProbabilityPct": 0,
           "precipitationMm": 0.0,
           "weatherCode": 3,
-          "windKph": 8.9,
-          "gustKph": 22.0,
-          "humidityPct": 59,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-13T13:00",
-          "tempC": 3.9,
-          "apparentTempC": -0.3,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 3,
-          "windKph": 9.3,
-          "gustKph": 23.4,
+          "windKph": 6.9,
+          "gustKph": 15.8,
           "humidityPct": 53,
           "risk": {
             "levelCode": 0,
@@ -1232,86 +852,14 @@
           }
         },
         {
-          "time": "2026-12-13T14:00",
-          "tempC": 4.6,
-          "apparentTempC": 0.3,
+          "time": "2026-12-19T09:00",
+          "tempC": -4.2,
+          "apparentTempC": -8.7,
           "precipitationProbabilityPct": 0,
           "precipitationMm": 0.0,
           "weatherCode": 3,
-          "windKph": 9.9,
-          "gustKph": 25.2,
-          "humidityPct": 48,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-13T15:00",
-          "tempC": 4.9,
-          "apparentTempC": 0.5,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 3,
-          "windKph": 10.3,
-          "gustKph": 25.9,
-          "humidityPct": 45,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-13T16:00",
-          "tempC": 4.8,
-          "apparentTempC": 0.4,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 3,
-          "windKph": 10.5,
-          "gustKph": 26.3,
-          "humidityPct": 45,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-13T17:00",
-          "tempC": 4.4,
-          "apparentTempC": -0.1,
-          "precipitationProbabilityPct": 1,
-          "precipitationMm": 0.0,
-          "weatherCode": 3,
-          "windKph": 10.7,
-          "gustKph": 25.9,
-          "humidityPct": 46,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-13T18:00",
-          "tempC": 3.9,
-          "apparentTempC": -0.6,
-          "precipitationProbabilityPct": 1,
-          "precipitationMm": 0.0,
-          "weatherCode": 3,
-          "windKph": 10.9,
-          "gustKph": 25.2,
+          "windKph": 7.5,
+          "gustKph": 16.6,
           "humidityPct": 49,
           "risk": {
             "levelCode": 0,
@@ -1322,15 +870,15 @@
           }
         },
         {
-          "time": "2026-12-13T19:00",
-          "tempC": 3.2,
-          "apparentTempC": -1.3,
-          "precipitationProbabilityPct": 1,
+          "time": "2026-12-19T10:00",
+          "tempC": -3.1,
+          "apparentTempC": -7.8,
+          "precipitationProbabilityPct": 0,
           "precipitationMm": 0.0,
           "weatherCode": 3,
-          "windKph": 11.2,
-          "gustKph": 24.5,
-          "humidityPct": 51,
+          "windKph": 8.0,
+          "gustKph": 18.4,
+          "humidityPct": 45,
           "risk": {
             "levelCode": 0,
             "level": "양호",
@@ -1340,20 +888,470 @@
           }
         },
         {
-          "time": "2026-12-13T20:00",
-          "tempC": 2.5,
-          "apparentTempC": -2.0,
-          "precipitationProbabilityPct": 2,
+          "time": "2026-12-19T11:00",
+          "tempC": -1.8,
+          "apparentTempC": -6.5,
+          "precipitationProbabilityPct": 0,
           "precipitationMm": 0.0,
           "weatherCode": 3,
-          "windKph": 11.4,
-          "gustKph": 23.8,
-          "humidityPct": 54,
+          "windKph": 8.6,
+          "gustKph": 21.2,
+          "humidityPct": 40,
           "risk": {
             "levelCode": 0,
             "level": "양호",
             "flags": [
               "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-19T12:00",
+          "tempC": -0.7,
+          "apparentTempC": -5.5,
+          "precipitationProbabilityPct": 0,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 9.1,
+          "gustKph": 23.4,
+          "humidityPct": 38,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-19T13:00",
+          "tempC": 0.1,
+          "apparentTempC": -4.8,
+          "precipitationProbabilityPct": 0,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 9.5,
+          "gustKph": 24.5,
+          "humidityPct": 37,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-19T14:00",
+          "tempC": 0.7,
+          "apparentTempC": -4.2,
+          "precipitationProbabilityPct": 0,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 9.8,
+          "gustKph": 24.8,
+          "humidityPct": 37,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-19T15:00",
+          "tempC": 0.9,
+          "apparentTempC": -4.0,
+          "precipitationProbabilityPct": 0,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 9.9,
+          "gustKph": 24.8,
+          "humidityPct": 37,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-19T16:00",
+          "tempC": 0.5,
+          "apparentTempC": -4.2,
+          "precipitationProbabilityPct": 1,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 9.1,
+          "gustKph": 24.1,
+          "humidityPct": 39,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-19T17:00",
+          "tempC": -0.2,
+          "apparentTempC": -4.8,
+          "precipitationProbabilityPct": 1,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 8.4,
+          "gustKph": 22.7,
+          "humidityPct": 41,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-19T18:00",
+          "tempC": -0.8,
+          "apparentTempC": -5.3,
+          "precipitationProbabilityPct": 2,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 7.8,
+          "gustKph": 21.6,
+          "humidityPct": 43,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-19T19:00",
+          "tempC": -1.1,
+          "apparentTempC": -5.7,
+          "precipitationProbabilityPct": 2,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 8.5,
+          "gustKph": 20.9,
+          "humidityPct": 43,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-19T20:00",
+          "tempC": -1.4,
+          "apparentTempC": -6.2,
+          "precipitationProbabilityPct": 2,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 9.6,
+          "gustKph": 20.2,
+          "humidityPct": 43,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-20T05:00",
+          "tempC": -4.9,
+          "apparentTempC": -8.9,
+          "precipitationProbabilityPct": 8,
+          "precipitationMm": 0.0,
+          "weatherCode": 1,
+          "windKph": 5.6,
+          "gustKph": 13.3,
+          "humidityPct": 68,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-20T06:00",
+          "tempC": -4.8,
+          "apparentTempC": -8.8,
+          "precipitationProbabilityPct": 11,
+          "precipitationMm": 0.0,
+          "weatherCode": 0,
+          "windKph": 5.4,
+          "gustKph": 11.5,
+          "humidityPct": 70,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-20T07:00",
+          "tempC": -2.8,
+          "apparentTempC": -6.5,
+          "precipitationProbabilityPct": 13,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 4.1,
+          "gustKph": 11.9,
+          "humidityPct": 63,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-20T08:00",
+          "tempC": -2.2,
+          "apparentTempC": -5.9,
+          "precipitationProbabilityPct": 15,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 4.3,
+          "gustKph": 10.8,
+          "humidityPct": 63,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-20T09:00",
+          "tempC": -1.6,
+          "apparentTempC": -5.2,
+          "precipitationProbabilityPct": 18,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 4.3,
+          "gustKph": 10.4,
+          "humidityPct": 63,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-20T10:00",
+          "tempC": -0.8,
+          "apparentTempC": -4.4,
+          "precipitationProbabilityPct": 23,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 4.4,
+          "gustKph": 11.2,
+          "humidityPct": 64,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-20T11:00",
+          "tempC": 0.2,
+          "apparentTempC": -3.4,
+          "precipitationProbabilityPct": 28,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 4.6,
+          "gustKph": 12.6,
+          "humidityPct": 63,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-20T12:00",
+          "tempC": 1.3,
+          "apparentTempC": -2.3,
+          "precipitationProbabilityPct": 34,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 5.0,
+          "gustKph": 14.4,
+          "humidityPct": 62,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-20T13:00",
+          "tempC": 2.3,
+          "apparentTempC": -1.3,
+          "precipitationProbabilityPct": 40,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 5.8,
+          "gustKph": 16.2,
+          "humidityPct": 62,
+          "risk": {
+            "levelCode": 1,
+            "level": "주의",
+            "flags": [
+              "비 가능성"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-20T14:00",
+          "tempC": 3.0,
+          "apparentTempC": -0.6,
+          "precipitationProbabilityPct": 46,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 6.7,
+          "gustKph": 17.6,
+          "humidityPct": 63,
+          "risk": {
+            "levelCode": 1,
+            "level": "주의",
+            "flags": [
+              "비 가능성"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-20T15:00",
+          "tempC": 3.4,
+          "apparentTempC": -0.2,
+          "precipitationProbabilityPct": 51,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 7.3,
+          "gustKph": 18.7,
+          "humidityPct": 65,
+          "risk": {
+            "levelCode": 1,
+            "level": "주의",
+            "flags": [
+              "비 가능성"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-20T16:00",
+          "tempC": 3.4,
+          "apparentTempC": -0.2,
+          "precipitationProbabilityPct": 54,
+          "precipitationMm": 0.6,
+          "weatherCode": 73,
+          "windKph": 7.7,
+          "gustKph": 19.1,
+          "humidityPct": 68,
+          "risk": {
+            "levelCode": 1,
+            "level": "주의",
+            "flags": [
+              "비 가능성"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-20T17:00",
+          "tempC": 3.0,
+          "apparentTempC": -0.6,
+          "precipitationProbabilityPct": 57,
+          "precipitationMm": 0.6,
+          "weatherCode": 73,
+          "windKph": 8.1,
+          "gustKph": 18.7,
+          "humidityPct": 73,
+          "risk": {
+            "levelCode": 1,
+            "level": "주의",
+            "flags": [
+              "비 가능성"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-20T18:00",
+          "tempC": 2.3,
+          "apparentTempC": -1.2,
+          "precipitationProbabilityPct": 59,
+          "precipitationMm": 0.6,
+          "weatherCode": 73,
+          "windKph": 8.3,
+          "gustKph": 18.0,
+          "humidityPct": 80,
+          "risk": {
+            "levelCode": 1,
+            "level": "주의",
+            "flags": [
+              "비 가능성"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-20T19:00",
+          "tempC": 1.6,
+          "apparentTempC": -1.9,
+          "precipitationProbabilityPct": 61,
+          "precipitationMm": 0.6,
+          "weatherCode": 73,
+          "windKph": 8.8,
+          "gustKph": 17.3,
+          "humidityPct": 87,
+          "risk": {
+            "levelCode": 1,
+            "level": "주의",
+            "flags": [
+              "비 가능성"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-20T20:00",
+          "tempC": 1.0,
+          "apparentTempC": -2.5,
+          "precipitationProbabilityPct": 62,
+          "precipitationMm": 0.6,
+          "weatherCode": 73,
+          "windKph": 9.0,
+          "gustKph": 16.9,
+          "humidityPct": 94,
+          "risk": {
+            "levelCode": 1,
+            "level": "주의",
+            "flags": [
+              "비 가능성"
             ]
           }
         }
@@ -1378,61 +1376,28 @@
       "gpxUrl": null,
       "mapQuery": "석성산·할미산성 순환 용인",
       "verificationDate": null,
-      "bestDay": "2026-12-12",
+      "bestDay": "2026-12-19",
       "bestScore": 100,
       "bestAdvice": "적극 추천",
       "bestReasons": [
         "강수 부담 적음",
-        "바람 무난",
-        "운동하기 좋은 기온"
+        "바람 무난"
       ],
       "weather": [
         {
-          "date": "2026-12-12",
+          "date": "2026-12-19",
           "weatherCode": 3,
           "weatherLabel": "흐림",
-          "tempMaxC": 7.7,
-          "tempMinC": -0.7,
-          "apparentMaxC": 4.6,
+          "tempMaxC": -0.7,
+          "tempMinC": -7.1,
+          "apparentMaxC": -5.7,
           "precipitationMm": 0.0,
-          "precipitationProbabilityPct": 2,
-          "windKph": 9.7,
-          "gustKph": 23.0,
-          "uvIndex": 2.5,
-          "sunrise": "07:35",
-          "sunset": "17:14",
-          "score": 100,
-          "reasons": [
-            "강수 부담 적음",
-            "바람 무난",
-            "운동하기 좋은 기온"
-          ],
-          "advice": "적극 추천",
-          "safety": {
-            "level": "양호",
-            "levelCode": 0,
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ],
-            "recommendedStart": "06:30",
-            "sunset": "17:14",
-            "officialCheckRequired": true
-          }
-        },
-        {
-          "date": "2026-12-13",
-          "weatherCode": 3,
-          "weatherLabel": "흐림",
-          "tempMaxC": 3.8,
-          "tempMinC": -3.7,
-          "apparentMaxC": -0.8,
-          "precipitationMm": 0.0,
-          "precipitationProbabilityPct": 2,
-          "windKph": 10.6,
-          "gustKph": 25.9,
-          "uvIndex": 1.3,
-          "sunrise": "07:36",
-          "sunset": "17:14",
+          "precipitationProbabilityPct": 11,
+          "windKph": 11.2,
+          "gustKph": 28.1,
+          "uvIndex": 2.3,
+          "sunrise": "07:40",
+          "sunset": "17:16",
           "score": 100,
           "reasons": [
             "강수 부담 적음",
@@ -1446,7 +1411,38 @@
               "예보상 큰 위험요소 없음"
             ],
             "recommendedStart": "06:30",
-            "sunset": "17:14",
+            "sunset": "17:16",
+            "officialCheckRequired": true
+          }
+        },
+        {
+          "date": "2026-12-20",
+          "weatherCode": 73,
+          "weatherLabel": "눈",
+          "tempMaxC": 3.9,
+          "tempMinC": -5.4,
+          "apparentMaxC": -1.3,
+          "precipitationMm": 7.0,
+          "precipitationProbabilityPct": 68,
+          "windKph": 10.0,
+          "gustKph": 22.7,
+          "uvIndex": 2.1,
+          "sunrise": "07:40",
+          "sunset": "17:16",
+          "score": 61,
+          "reasons": [
+            "비 가능성 높음",
+            "바람 무난"
+          ],
+          "advice": "조건부 추천",
+          "safety": {
+            "level": "경계",
+            "levelCode": 2,
+            "flags": [
+              "젖은 노면 주의"
+            ],
+            "recommendedStart": "06:30",
+            "sunset": "17:16",
             "officialCheckRequired": true
           }
         }
@@ -1454,15 +1450,15 @@
       "rank": 3,
       "hourly": [
         {
-          "time": "2026-12-12T05:00",
-          "tempC": 0.5,
-          "apparentTempC": -2.2,
-          "precipitationProbabilityPct": 2,
+          "time": "2026-12-19T05:00",
+          "tempC": -6.7,
+          "apparentTempC": -11.4,
+          "precipitationProbabilityPct": 0,
           "precipitationMm": 0.0,
           "weatherCode": 3,
-          "windKph": 3.2,
-          "gustKph": 9.0,
-          "humidityPct": 93,
+          "windKph": 8.2,
+          "gustKph": 21.2,
+          "humidityPct": 56,
           "risk": {
             "levelCode": 0,
             "level": "양호",
@@ -1472,158 +1468,14 @@
           }
         },
         {
-          "time": "2026-12-12T06:00",
-          "tempC": 0.8,
-          "apparentTempC": -1.8,
-          "precipitationProbabilityPct": 2,
+          "time": "2026-12-19T06:00",
+          "tempC": -6.9,
+          "apparentTempC": -11.6,
+          "precipitationProbabilityPct": 0,
           "precipitationMm": 0.0,
           "weatherCode": 3,
-          "windKph": 3.0,
-          "gustKph": 8.3,
-          "humidityPct": 93,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-12T07:00",
-          "tempC": 0.8,
-          "apparentTempC": -1.8,
-          "precipitationProbabilityPct": 2,
-          "precipitationMm": 0.0,
-          "weatherCode": 3,
-          "windKph": 2.9,
-          "gustKph": 8.6,
-          "humidityPct": 92,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-12T08:00",
-          "tempC": 0.8,
-          "apparentTempC": -1.8,
-          "precipitationProbabilityPct": 1,
-          "precipitationMm": 0.0,
-          "weatherCode": 3,
-          "windKph": 3.2,
-          "gustKph": 9.7,
-          "humidityPct": 92,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-12T09:00",
-          "tempC": 1.4,
-          "apparentTempC": -1.3,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 2,
-          "windKph": 3.4,
-          "gustKph": 11.2,
-          "humidityPct": 88,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-12T10:00",
-          "tempC": 3.0,
-          "apparentTempC": 0.4,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 1,
-          "windKph": 3.2,
-          "gustKph": 13.3,
-          "humidityPct": 79,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-12T11:00",
-          "tempC": 5.2,
-          "apparentTempC": 2.5,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 1,
-          "windKph": 3.8,
-          "gustKph": 15.8,
-          "humidityPct": 69,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-12T12:00",
-          "tempC": 6.9,
-          "apparentTempC": 4.0,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 0,
-          "windKph": 5.2,
-          "gustKph": 18.4,
-          "humidityPct": 62,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-12T13:00",
-          "tempC": 7.6,
-          "apparentTempC": 4.6,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 0,
-          "windKph": 6.3,
-          "gustKph": 20.2,
-          "humidityPct": 59,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-12T14:00",
-          "tempC": 7.8,
-          "apparentTempC": 4.6,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 0,
-          "windKph": 7.4,
-          "gustKph": 21.6,
+          "windKph": 8.1,
+          "gustKph": 20.9,
           "humidityPct": 58,
           "risk": {
             "levelCode": 0,
@@ -1634,123 +1486,15 @@
           }
         },
         {
-          "time": "2026-12-12T15:00",
-          "tempC": 7.4,
-          "apparentTempC": 4.1,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 0,
-          "windKph": 8.4,
-          "gustKph": 22.7,
-          "humidityPct": 60,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-12T16:00",
-          "tempC": 6.0,
-          "apparentTempC": 2.6,
-          "precipitationProbabilityPct": 1,
-          "precipitationMm": 0.0,
-          "weatherCode": 0,
-          "windKph": 9.2,
-          "gustKph": 23.0,
-          "humidityPct": 68,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-12T17:00",
-          "tempC": 4.0,
-          "apparentTempC": 0.6,
-          "precipitationProbabilityPct": 2,
-          "precipitationMm": 0.0,
-          "weatherCode": 0,
-          "windKph": 9.7,
-          "gustKph": 22.3,
-          "humidityPct": 79,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-12T18:00",
-          "tempC": 2.4,
-          "apparentTempC": -1.0,
-          "precipitationProbabilityPct": 2,
-          "precipitationMm": 0.0,
-          "weatherCode": 0,
-          "windKph": 9.7,
-          "gustKph": 22.0,
-          "humidityPct": 89,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-12T19:00",
-          "tempC": 1.3,
-          "apparentTempC": -2.0,
-          "precipitationProbabilityPct": 2,
-          "precipitationMm": 0.0,
-          "weatherCode": 1,
-          "windKph": 8.3,
-          "gustKph": 21.6,
-          "humidityPct": 93,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-12T20:00",
-          "tempC": 0.6,
-          "apparentTempC": -2.6,
-          "precipitationProbabilityPct": 1,
-          "precipitationMm": 0.0,
-          "weatherCode": 2,
-          "windKph": 6.7,
-          "gustKph": 20.9,
-          "humidityPct": 93,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-13T05:00",
-          "tempC": -1.2,
-          "apparentTempC": -4.5,
+          "time": "2026-12-19T07:00",
+          "tempC": -6.8,
+          "apparentTempC": -11.5,
           "precipitationProbabilityPct": 0,
           "precipitationMm": 0.0,
           "weatherCode": 3,
-          "windKph": 6.0,
-          "gustKph": 14.8,
-          "humidityPct": 94,
+          "windKph": 8.1,
+          "gustKph": 20.5,
+          "humidityPct": 56,
           "risk": {
             "levelCode": 0,
             "level": "양호",
@@ -1760,140 +1504,14 @@
           }
         },
         {
-          "time": "2026-12-13T06:00",
-          "tempC": -1.3,
-          "apparentTempC": -4.7,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 3,
-          "windKph": 6.2,
-          "gustKph": 15.5,
-          "humidityPct": 94,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-13T07:00",
-          "tempC": -1.3,
-          "apparentTempC": -4.7,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 3,
-          "windKph": 6.5,
-          "gustKph": 16.6,
-          "humidityPct": 92,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-13T08:00",
-          "tempC": -1.2,
-          "apparentTempC": -4.7,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 3,
-          "windKph": 6.7,
-          "gustKph": 17.3,
-          "humidityPct": 90,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-13T09:00",
-          "tempC": -0.9,
-          "apparentTempC": -4.5,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 3,
-          "windKph": 7.0,
-          "gustKph": 18.4,
-          "humidityPct": 85,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-13T10:00",
-          "tempC": -0.3,
-          "apparentTempC": -4.0,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 3,
-          "windKph": 7.3,
-          "gustKph": 19.4,
-          "humidityPct": 78,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-13T11:00",
-          "tempC": 0.5,
-          "apparentTempC": -3.3,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 3,
-          "windKph": 7.8,
-          "gustKph": 20.9,
-          "humidityPct": 69,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-13T12:00",
-          "tempC": 1.6,
-          "apparentTempC": -2.5,
+          "time": "2026-12-19T08:00",
+          "tempC": -6.4,
+          "apparentTempC": -11.2,
           "precipitationProbabilityPct": 0,
           "precipitationMm": 0.0,
           "weatherCode": 3,
           "windKph": 8.4,
-          "gustKph": 22.3,
-          "humidityPct": 60,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-13T13:00",
-          "tempC": 2.5,
-          "apparentTempC": -1.7,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 3,
-          "windKph": 8.7,
-          "gustKph": 23.8,
+          "gustKph": 20.5,
           "humidityPct": 52,
           "risk": {
             "levelCode": 0,
@@ -1904,86 +1522,14 @@
           }
         },
         {
-          "time": "2026-12-13T14:00",
-          "tempC": 3.3,
-          "apparentTempC": -1.1,
+          "time": "2026-12-19T09:00",
+          "tempC": -5.7,
+          "apparentTempC": -10.5,
           "precipitationProbabilityPct": 0,
           "precipitationMm": 0.0,
           "weatherCode": 3,
-          "windKph": 9.2,
-          "gustKph": 24.8,
-          "humidityPct": 47,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-13T15:00",
-          "tempC": 3.6,
-          "apparentTempC": -0.8,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 3,
-          "windKph": 9.6,
-          "gustKph": 25.6,
-          "humidityPct": 44,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-13T16:00",
-          "tempC": 3.5,
-          "apparentTempC": -0.9,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 3,
-          "windKph": 9.8,
-          "gustKph": 25.9,
-          "humidityPct": 44,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-13T17:00",
-          "tempC": 3.2,
-          "apparentTempC": -1.3,
-          "precipitationProbabilityPct": 1,
-          "precipitationMm": 0.0,
-          "weatherCode": 3,
-          "windKph": 9.8,
-          "gustKph": 25.9,
-          "humidityPct": 46,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-13T18:00",
-          "tempC": 2.5,
-          "apparentTempC": -1.9,
-          "precipitationProbabilityPct": 1,
-          "precipitationMm": 0.0,
-          "weatherCode": 3,
-          "windKph": 9.9,
-          "gustKph": 25.6,
+          "windKph": 8.7,
+          "gustKph": 21.2,
           "humidityPct": 48,
           "risk": {
             "levelCode": 0,
@@ -1994,15 +1540,15 @@
           }
         },
         {
-          "time": "2026-12-13T19:00",
-          "tempC": 1.8,
-          "apparentTempC": -2.6,
+          "time": "2026-12-19T10:00",
+          "tempC": -4.5,
+          "apparentTempC": -9.5,
           "precipitationProbabilityPct": 1,
           "precipitationMm": 0.0,
           "weatherCode": 3,
-          "windKph": 9.9,
-          "gustKph": 25.2,
-          "humidityPct": 52,
+          "windKph": 9.1,
+          "gustKph": 22.7,
+          "humidityPct": 43,
           "risk": {
             "levelCode": 0,
             "level": "양호",
@@ -2012,20 +1558,470 @@
           }
         },
         {
-          "time": "2026-12-13T20:00",
-          "tempC": 1.1,
-          "apparentTempC": -3.4,
+          "time": "2026-12-19T11:00",
+          "tempC": -3.1,
+          "apparentTempC": -8.1,
           "precipitationProbabilityPct": 2,
           "precipitationMm": 0.0,
           "weatherCode": 3,
-          "windKph": 10.2,
+          "windKph": 9.3,
           "gustKph": 24.8,
-          "humidityPct": 55,
+          "humidityPct": 38,
           "risk": {
             "levelCode": 0,
             "level": "양호",
             "flags": [
               "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-19T12:00",
+          "tempC": -2.0,
+          "apparentTempC": -7.0,
+          "precipitationProbabilityPct": 2,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 9.7,
+          "gustKph": 26.6,
+          "humidityPct": 35,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-19T13:00",
+          "tempC": -1.3,
+          "apparentTempC": -6.3,
+          "precipitationProbabilityPct": 2,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 9.9,
+          "gustKph": 27.4,
+          "humidityPct": 34,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-19T14:00",
+          "tempC": -0.8,
+          "apparentTempC": -5.8,
+          "precipitationProbabilityPct": 1,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 9.9,
+          "gustKph": 27.7,
+          "humidityPct": 35,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-19T15:00",
+          "tempC": -0.7,
+          "apparentTempC": -5.7,
+          "precipitationProbabilityPct": 0,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 9.8,
+          "gustKph": 27.4,
+          "humidityPct": 37,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-19T16:00",
+          "tempC": -1.2,
+          "apparentTempC": -6.0,
+          "precipitationProbabilityPct": 0,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 9.3,
+          "gustKph": 26.3,
+          "humidityPct": 39,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-19T17:00",
+          "tempC": -2.0,
+          "apparentTempC": -6.7,
+          "precipitationProbabilityPct": 0,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 8.7,
+          "gustKph": 25.2,
+          "humidityPct": 43,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-19T18:00",
+          "tempC": -2.6,
+          "apparentTempC": -7.3,
+          "precipitationProbabilityPct": 0,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 8.4,
+          "gustKph": 24.1,
+          "humidityPct": 45,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-19T19:00",
+          "tempC": -2.9,
+          "apparentTempC": -7.8,
+          "precipitationProbabilityPct": 2,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 9.3,
+          "gustKph": 23.8,
+          "humidityPct": 45,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-19T20:00",
+          "tempC": -3.1,
+          "apparentTempC": -8.2,
+          "precipitationProbabilityPct": 4,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 10.5,
+          "gustKph": 24.1,
+          "humidityPct": 43,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-20T05:00",
+          "tempC": -5.3,
+          "apparentTempC": -9.8,
+          "precipitationProbabilityPct": 12,
+          "precipitationMm": 0.0,
+          "weatherCode": 0,
+          "windKph": 7.7,
+          "gustKph": 16.2,
+          "humidityPct": 65,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-20T06:00",
+          "tempC": -5.1,
+          "apparentTempC": -9.5,
+          "precipitationProbabilityPct": 14,
+          "precipitationMm": 0.0,
+          "weatherCode": 0,
+          "windKph": 7.9,
+          "gustKph": 15.8,
+          "humidityPct": 66,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-20T07:00",
+          "tempC": -2.7,
+          "apparentTempC": -7.2,
+          "precipitationProbabilityPct": 16,
+          "precipitationMm": 0.0,
+          "weatherCode": 2,
+          "windKph": 7.9,
+          "gustKph": 16.6,
+          "humidityPct": 56,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-20T08:00",
+          "tempC": -2.0,
+          "apparentTempC": -6.5,
+          "precipitationProbabilityPct": 19,
+          "precipitationMm": 0.0,
+          "weatherCode": 2,
+          "windKph": 8.2,
+          "gustKph": 16.9,
+          "humidityPct": 56,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-20T09:00",
+          "tempC": -1.4,
+          "apparentTempC": -5.8,
+          "precipitationProbabilityPct": 22,
+          "precipitationMm": 0.0,
+          "weatherCode": 2,
+          "windKph": 8.2,
+          "gustKph": 16.9,
+          "humidityPct": 56,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-20T10:00",
+          "tempC": -0.7,
+          "apparentTempC": -5.0,
+          "precipitationProbabilityPct": 27,
+          "precipitationMm": 0.1,
+          "weatherCode": 51,
+          "windKph": 8.2,
+          "gustKph": 17.3,
+          "humidityPct": 58,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-20T11:00",
+          "tempC": 0.0,
+          "apparentTempC": -4.1,
+          "precipitationProbabilityPct": 33,
+          "precipitationMm": 0.1,
+          "weatherCode": 51,
+          "windKph": 7.7,
+          "gustKph": 18.0,
+          "humidityPct": 61,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-20T12:00",
+          "tempC": 0.7,
+          "apparentTempC": -3.1,
+          "precipitationProbabilityPct": 39,
+          "precipitationMm": 0.1,
+          "weatherCode": 51,
+          "windKph": 7.4,
+          "gustKph": 18.7,
+          "humidityPct": 65,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-20T13:00",
+          "tempC": 1.4,
+          "apparentTempC": -2.3,
+          "precipitationProbabilityPct": 45,
+          "precipitationMm": 0.1,
+          "weatherCode": 51,
+          "windKph": 7.1,
+          "gustKph": 19.4,
+          "humidityPct": 70,
+          "risk": {
+            "levelCode": 1,
+            "level": "주의",
+            "flags": [
+              "비 가능성"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-20T14:00",
+          "tempC": 1.9,
+          "apparentTempC": -1.6,
+          "precipitationProbabilityPct": 50,
+          "precipitationMm": 0.1,
+          "weatherCode": 51,
+          "windKph": 6.8,
+          "gustKph": 20.5,
+          "humidityPct": 74,
+          "risk": {
+            "levelCode": 1,
+            "level": "주의",
+            "flags": [
+              "비 가능성"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-20T15:00",
+          "tempC": 2.1,
+          "apparentTempC": -1.3,
+          "precipitationProbabilityPct": 55,
+          "precipitationMm": 0.1,
+          "weatherCode": 51,
+          "windKph": 7.0,
+          "gustKph": 20.9,
+          "humidityPct": 78,
+          "risk": {
+            "levelCode": 1,
+            "level": "주의",
+            "flags": [
+              "비 가능성"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-20T16:00",
+          "tempC": 2.0,
+          "apparentTempC": -1.4,
+          "precipitationProbabilityPct": 58,
+          "precipitationMm": 0.7,
+          "weatherCode": 73,
+          "windKph": 7.4,
+          "gustKph": 21.2,
+          "humidityPct": 82,
+          "risk": {
+            "levelCode": 1,
+            "level": "주의",
+            "flags": [
+              "비 가능성"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-20T17:00",
+          "tempC": 1.6,
+          "apparentTempC": -1.8,
+          "precipitationProbabilityPct": 61,
+          "precipitationMm": 0.7,
+          "weatherCode": 73,
+          "windKph": 8.0,
+          "gustKph": 21.6,
+          "humidityPct": 86,
+          "risk": {
+            "levelCode": 1,
+            "level": "주의",
+            "flags": [
+              "비 가능성"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-20T18:00",
+          "tempC": 1.0,
+          "apparentTempC": -2.5,
+          "precipitationProbabilityPct": 63,
+          "precipitationMm": 0.7,
+          "weatherCode": 73,
+          "windKph": 8.5,
+          "gustKph": 21.6,
+          "humidityPct": 90,
+          "risk": {
+            "levelCode": 1,
+            "level": "주의",
+            "flags": [
+              "비 가능성"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-20T19:00",
+          "tempC": 0.4,
+          "apparentTempC": -3.2,
+          "precipitationProbabilityPct": 65,
+          "precipitationMm": 0.7,
+          "weatherCode": 73,
+          "windKph": 9.2,
+          "gustKph": 21.6,
+          "humidityPct": 94,
+          "risk": {
+            "levelCode": 1,
+            "level": "주의",
+            "flags": [
+              "비 가능성"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-20T20:00",
+          "tempC": -0.2,
+          "apparentTempC": -3.8,
+          "precipitationProbabilityPct": 66,
+          "precipitationMm": 0.7,
+          "weatherCode": 73,
+          "windKph": 9.6,
+          "gustKph": 21.6,
+          "humidityPct": 97,
+          "risk": {
+            "levelCode": 1,
+            "level": "주의",
+            "flags": [
+              "비 가능성"
             ]
           }
         }
@@ -2050,7 +2046,7 @@
       "gpxUrl": null,
       "mapQuery": "청계산 옛골·매봉 순환 성남·서울",
       "verificationDate": null,
-      "bestDay": "2026-12-12",
+      "bestDay": "2026-12-19",
       "bestScore": 100,
       "bestAdvice": "적극 추천",
       "bestReasons": [
@@ -2059,19 +2055,19 @@
       ],
       "weather": [
         {
-          "date": "2026-12-12",
+          "date": "2026-12-19",
           "weatherCode": 3,
           "weatherLabel": "흐림",
-          "tempMaxC": 5.4,
-          "tempMinC": -3.0,
-          "apparentMaxC": 2.2,
+          "tempMaxC": -2.4,
+          "tempMinC": -8.4,
+          "apparentMaxC": -7.3,
           "precipitationMm": 0.0,
-          "precipitationProbabilityPct": 2,
-          "windKph": 9.1,
-          "gustKph": 20.5,
+          "precipitationProbabilityPct": 4,
+          "windKph": 9.4,
+          "gustKph": 28.1,
           "uvIndex": 2.4,
-          "sunrise": "07:36",
-          "sunset": "17:13",
+          "sunrise": "07:41",
+          "sunset": "17:16",
           "score": 100,
           "reasons": [
             "강수 부담 적음",
@@ -2085,38 +2081,38 @@
               "예보상 큰 위험요소 없음"
             ],
             "recommendedStart": "06:30",
-            "sunset": "17:13",
+            "sunset": "17:16",
             "officialCheckRequired": true
           }
         },
         {
-          "date": "2026-12-13",
-          "weatherCode": 3,
-          "weatherLabel": "흐림",
-          "tempMaxC": 1.4,
-          "tempMinC": -5.7,
-          "apparentMaxC": -3.1,
-          "precipitationMm": 0.0,
-          "precipitationProbabilityPct": 0,
-          "windKph": 10.4,
-          "gustKph": 24.8,
-          "uvIndex": 1.4,
-          "sunrise": "07:37",
-          "sunset": "17:14",
-          "score": 100,
+          "date": "2026-12-20",
+          "weatherCode": 73,
+          "weatherLabel": "눈",
+          "tempMaxC": 1.9,
+          "tempMinC": -7.5,
+          "apparentMaxC": -2.4,
+          "precipitationMm": 5.2,
+          "precipitationProbabilityPct": 67,
+          "windKph": 6.4,
+          "gustKph": 19.8,
+          "uvIndex": 2.1,
+          "sunrise": "07:41",
+          "sunset": "17:16",
+          "score": 62,
           "reasons": [
-            "강수 부담 적음",
+            "비 가능성 높음",
             "바람 무난"
           ],
-          "advice": "적극 추천",
+          "advice": "조건부 추천",
           "safety": {
-            "level": "양호",
-            "levelCode": 0,
+            "level": "경계",
+            "levelCode": 2,
             "flags": [
-              "예보상 큰 위험요소 없음"
+              "젖은 노면 주의"
             ],
             "recommendedStart": "06:30",
-            "sunset": "17:14",
+            "sunset": "17:16",
             "officialCheckRequired": true
           }
         }
@@ -2124,231 +2120,15 @@
       "rank": 4,
       "hourly": [
         {
-          "time": "2026-12-12T05:00",
-          "tempC": -2.0,
-          "apparentTempC": -4.9,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 2,
-          "windKph": 2.7,
-          "gustKph": 6.8,
-          "humidityPct": 95,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-12T06:00",
-          "tempC": -1.9,
-          "apparentTempC": -4.8,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 2,
-          "windKph": 3.1,
-          "gustKph": 6.8,
-          "humidityPct": 95,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-12T07:00",
-          "tempC": -2.0,
-          "apparentTempC": -4.8,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 2,
-          "windKph": 2.7,
-          "gustKph": 7.2,
-          "humidityPct": 95,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-12T08:00",
-          "tempC": -1.9,
-          "apparentTempC": -4.8,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 2,
-          "windKph": 2.3,
-          "gustKph": 7.6,
-          "humidityPct": 94,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-12T09:00",
-          "tempC": -1.4,
-          "apparentTempC": -4.2,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 2,
-          "windKph": 2.3,
-          "gustKph": 9.0,
-          "humidityPct": 91,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-12T10:00",
-          "tempC": 0.2,
-          "apparentTempC": -2.7,
+          "time": "2026-12-19T05:00",
+          "tempC": -7.9,
+          "apparentTempC": -12.7,
           "precipitationProbabilityPct": 1,
           "precipitationMm": 0.0,
-          "weatherCode": 1,
-          "windKph": 3.1,
-          "gustKph": 11.5,
-          "humidityPct": 82,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-12T11:00",
-          "tempC": 2.4,
-          "apparentTempC": -0.6,
-          "precipitationProbabilityPct": 1,
-          "precipitationMm": 0.0,
-          "weatherCode": 0,
-          "windKph": 4.2,
-          "gustKph": 14.8,
-          "humidityPct": 71,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-12T12:00",
-          "tempC": 4.1,
-          "apparentTempC": 1.0,
-          "precipitationProbabilityPct": 2,
-          "precipitationMm": 0.0,
-          "weatherCode": 0,
-          "windKph": 5.2,
-          "gustKph": 17.3,
-          "humidityPct": 64,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-12T13:00",
-          "tempC": 5.1,
-          "apparentTempC": 1.8,
-          "precipitationProbabilityPct": 2,
-          "precipitationMm": 0.0,
-          "weatherCode": 0,
-          "windKph": 5.9,
-          "gustKph": 18.7,
-          "humidityPct": 61,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-12T14:00",
-          "tempC": 5.5,
-          "apparentTempC": 2.2,
-          "precipitationProbabilityPct": 2,
-          "precipitationMm": 0.0,
-          "weatherCode": 0,
-          "windKph": 6.6,
-          "gustKph": 19.8,
-          "humidityPct": 60,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-12T15:00",
-          "tempC": 5.4,
-          "apparentTempC": 2.0,
-          "precipitationProbabilityPct": 2,
-          "precipitationMm": 0.0,
-          "weatherCode": 0,
-          "windKph": 7.0,
-          "gustKph": 20.5,
-          "humidityPct": 61,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-12T16:00",
-          "tempC": 4.3,
-          "apparentTempC": 0.9,
-          "precipitationProbabilityPct": 1,
-          "precipitationMm": 0.0,
-          "weatherCode": 0,
-          "windKph": 7.4,
-          "gustKph": 20.5,
-          "humidityPct": 67,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-12T17:00",
-          "tempC": 2.6,
-          "apparentTempC": -0.9,
-          "precipitationProbabilityPct": 1,
-          "precipitationMm": 0.0,
-          "weatherCode": 0,
+          "weatherCode": 3,
           "windKph": 8.5,
-          "gustKph": 19.8,
-          "humidityPct": 76,
+          "gustKph": 22.0,
+          "humidityPct": 52,
           "risk": {
             "levelCode": 0,
             "level": "양호",
@@ -2358,51 +2138,15 @@
           }
         },
         {
-          "time": "2026-12-12T18:00",
-          "tempC": 1.1,
-          "apparentTempC": -2.5,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 0,
-          "windKph": 9.1,
-          "gustKph": 19.4,
-          "humidityPct": 84,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-12T19:00",
-          "tempC": 0.2,
-          "apparentTempC": -3.3,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 1,
-          "windKph": 7.7,
-          "gustKph": 19.4,
-          "humidityPct": 87,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-12T20:00",
-          "tempC": -0.5,
-          "apparentTempC": -3.8,
-          "precipitationProbabilityPct": 0,
+          "time": "2026-12-19T06:00",
+          "tempC": -8.1,
+          "apparentTempC": -12.9,
+          "precipitationProbabilityPct": 2,
           "precipitationMm": 0.0,
           "weatherCode": 2,
-          "windKph": 5.5,
-          "gustKph": 19.1,
-          "humidityPct": 88,
+          "windKph": 8.1,
+          "gustKph": 21.6,
+          "humidityPct": 53,
           "risk": {
             "levelCode": 0,
             "level": "양호",
@@ -2412,15 +2156,15 @@
           }
         },
         {
-          "time": "2026-12-13T05:00",
-          "tempC": -2.9,
-          "apparentTempC": -6.3,
-          "precipitationProbabilityPct": 0,
+          "time": "2026-12-19T07:00",
+          "tempC": -8.1,
+          "apparentTempC": -12.8,
+          "precipitationProbabilityPct": 2,
           "precipitationMm": 0.0,
-          "weatherCode": 3,
-          "windKph": 5.6,
-          "gustKph": 13.0,
-          "humidityPct": 92,
+          "weatherCode": 2,
+          "windKph": 7.6,
+          "gustKph": 20.5,
+          "humidityPct": 51,
           "risk": {
             "levelCode": 0,
             "level": "양호",
@@ -2430,15 +2174,15 @@
           }
         },
         {
-          "time": "2026-12-13T06:00",
-          "tempC": -3.0,
-          "apparentTempC": -6.5,
-          "precipitationProbabilityPct": 0,
+          "time": "2026-12-19T08:00",
+          "tempC": -7.9,
+          "apparentTempC": -12.6,
+          "precipitationProbabilityPct": 1,
           "precipitationMm": 0.0,
-          "weatherCode": 3,
-          "windKph": 5.6,
-          "gustKph": 13.3,
-          "humidityPct": 92,
+          "weatherCode": 2,
+          "windKph": 7.1,
+          "gustKph": 19.4,
+          "humidityPct": 49,
           "risk": {
             "levelCode": 0,
             "level": "양호",
@@ -2448,194 +2192,14 @@
           }
         },
         {
-          "time": "2026-12-13T07:00",
-          "tempC": -3.0,
-          "apparentTempC": -6.5,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 3,
-          "windKph": 5.7,
-          "gustKph": 14.0,
-          "humidityPct": 91,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-13T08:00",
-          "tempC": -2.9,
-          "apparentTempC": -6.5,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 3,
-          "windKph": 5.8,
-          "gustKph": 15.1,
-          "humidityPct": 88,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-13T09:00",
-          "tempC": -2.7,
-          "apparentTempC": -6.3,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 3,
-          "windKph": 6.0,
-          "gustKph": 15.8,
-          "humidityPct": 84,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-13T10:00",
-          "tempC": -2.2,
-          "apparentTempC": -5.9,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 3,
-          "windKph": 6.3,
-          "gustKph": 16.9,
-          "humidityPct": 78,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-13T11:00",
-          "tempC": -1.4,
-          "apparentTempC": -5.3,
+          "time": "2026-12-19T09:00",
+          "tempC": -7.4,
+          "apparentTempC": -12.0,
           "precipitationProbabilityPct": 0,
           "precipitationMm": 0.0,
           "weatherCode": 3,
           "windKph": 6.8,
-          "gustKph": 18.4,
-          "humidityPct": 69,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-13T12:00",
-          "tempC": -0.5,
-          "apparentTempC": -4.6,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 3,
-          "windKph": 7.2,
-          "gustKph": 19.8,
-          "humidityPct": 61,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-13T13:00",
-          "tempC": 0.3,
-          "apparentTempC": -3.8,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 3,
-          "windKph": 7.6,
-          "gustKph": 21.2,
-          "humidityPct": 54,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-13T14:00",
-          "tempC": 1.0,
-          "apparentTempC": -3.3,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 3,
-          "windKph": 7.9,
-          "gustKph": 22.3,
-          "humidityPct": 48,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-13T15:00",
-          "tempC": 1.3,
-          "apparentTempC": -3.1,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 3,
-          "windKph": 8.3,
-          "gustKph": 23.4,
-          "humidityPct": 45,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-13T16:00",
-          "tempC": 1.3,
-          "apparentTempC": -3.2,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 3,
-          "windKph": 8.5,
-          "gustKph": 24.1,
-          "humidityPct": 45,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-13T17:00",
-          "tempC": 1.0,
-          "apparentTempC": -3.5,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 3,
-          "windKph": 8.9,
-          "gustKph": 24.1,
+          "gustKph": 19.1,
           "humidityPct": 46,
           "risk": {
             "levelCode": 0,
@@ -2646,15 +2210,105 @@
           }
         },
         {
-          "time": "2026-12-13T18:00",
-          "tempC": 0.4,
-          "apparentTempC": -4.1,
+          "time": "2026-12-19T10:00",
+          "tempC": -6.5,
+          "apparentTempC": -11.2,
+          "precipitationProbabilityPct": 0,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 7.0,
+          "gustKph": 20.2,
+          "humidityPct": 43,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-19T11:00",
+          "tempC": -5.3,
+          "apparentTempC": -10.0,
+          "precipitationProbabilityPct": 0,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 7.6,
+          "gustKph": 22.0,
+          "humidityPct": 40,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-19T12:00",
+          "tempC": -4.2,
+          "apparentTempC": -9.0,
+          "precipitationProbabilityPct": 0,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 8.0,
+          "gustKph": 23.4,
+          "humidityPct": 38,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-19T13:00",
+          "tempC": -3.4,
+          "apparentTempC": -8.2,
+          "precipitationProbabilityPct": 0,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 8.5,
+          "gustKph": 24.5,
+          "humidityPct": 37,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-19T14:00",
+          "tempC": -2.7,
+          "apparentTempC": -7.6,
+          "precipitationProbabilityPct": 0,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 9.0,
+          "gustKph": 25.6,
+          "humidityPct": 36,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-19T15:00",
+          "tempC": -2.4,
+          "apparentTempC": -7.3,
           "precipitationProbabilityPct": 0,
           "precipitationMm": 0.0,
           "weatherCode": 3,
           "windKph": 9.4,
-          "gustKph": 24.5,
-          "humidityPct": 48,
+          "gustKph": 25.9,
+          "humidityPct": 36,
           "risk": {
             "levelCode": 0,
             "level": "양호",
@@ -2664,15 +2318,231 @@
           }
         },
         {
-          "time": "2026-12-13T19:00",
-          "tempC": -0.2,
+          "time": "2026-12-19T16:00",
+          "tempC": -2.6,
+          "apparentTempC": -7.5,
+          "precipitationProbabilityPct": 0,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 9.4,
+          "gustKph": 25.6,
+          "humidityPct": 36,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-19T17:00",
+          "tempC": -3.1,
+          "apparentTempC": -8.0,
+          "precipitationProbabilityPct": 0,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 9.1,
+          "gustKph": 24.5,
+          "humidityPct": 38,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-19T18:00",
+          "tempC": -3.7,
+          "apparentTempC": -8.6,
+          "precipitationProbabilityPct": 0,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 8.9,
+          "gustKph": 23.8,
+          "humidityPct": 40,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-19T19:00",
+          "tempC": -4.1,
+          "apparentTempC": -9.0,
+          "precipitationProbabilityPct": 1,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 8.7,
+          "gustKph": 23.4,
+          "humidityPct": 41,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-19T20:00",
+          "tempC": -4.6,
+          "apparentTempC": -9.4,
+          "precipitationProbabilityPct": 3,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 8.6,
+          "gustKph": 22.7,
+          "humidityPct": 41,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-20T05:00",
+          "tempC": -7.5,
+          "apparentTempC": -11.4,
+          "precipitationProbabilityPct": 7,
+          "precipitationMm": 0.0,
+          "weatherCode": 0,
+          "windKph": 3.6,
+          "gustKph": 10.8,
+          "humidityPct": 69,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-20T06:00",
+          "tempC": -7.3,
+          "apparentTempC": -11.2,
+          "precipitationProbabilityPct": 11,
+          "precipitationMm": 0.0,
+          "weatherCode": 0,
+          "windKph": 3.4,
+          "gustKph": 9.7,
+          "humidityPct": 70,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-20T07:00",
+          "tempC": -5.5,
+          "apparentTempC": -9.4,
+          "precipitationProbabilityPct": 14,
+          "precipitationMm": 0.0,
+          "weatherCode": 2,
+          "windKph": 3.8,
+          "gustKph": 10.4,
+          "humidityPct": 64,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-20T08:00",
+          "tempC": -4.9,
+          "apparentTempC": -8.7,
+          "precipitationProbabilityPct": 16,
+          "precipitationMm": 0.0,
+          "weatherCode": 2,
+          "windKph": 3.8,
+          "gustKph": 10.1,
+          "humidityPct": 64,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-20T09:00",
+          "tempC": -4.2,
+          "apparentTempC": -8.0,
+          "precipitationProbabilityPct": 20,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 3.8,
+          "gustKph": 10.1,
+          "humidityPct": 64,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-20T10:00",
+          "tempC": -3.3,
+          "apparentTempC": -7.1,
+          "precipitationProbabilityPct": 25,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 3.8,
+          "gustKph": 10.8,
+          "humidityPct": 62,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-20T11:00",
+          "tempC": -2.2,
+          "apparentTempC": -5.9,
+          "precipitationProbabilityPct": 32,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 3.8,
+          "gustKph": 12.2,
+          "humidityPct": 61,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-20T12:00",
+          "tempC": -1.1,
           "apparentTempC": -4.8,
-          "precipitationProbabilityPct": 0,
+          "precipitationProbabilityPct": 38,
           "precipitationMm": 0.0,
           "weatherCode": 3,
-          "windKph": 9.7,
-          "gustKph": 24.5,
-          "humidityPct": 50,
+          "windKph": 4.1,
+          "gustKph": 14.0,
+          "humidityPct": 59,
           "risk": {
             "levelCode": 0,
             "level": "양호",
@@ -2682,20 +2552,146 @@
           }
         },
         {
-          "time": "2026-12-13T20:00",
-          "tempC": -0.8,
-          "apparentTempC": -5.5,
-          "precipitationProbabilityPct": 0,
+          "time": "2026-12-20T13:00",
+          "tempC": -0.1,
+          "apparentTempC": -3.7,
+          "precipitationProbabilityPct": 44,
           "precipitationMm": 0.0,
           "weatherCode": 3,
-          "windKph": 10.1,
-          "gustKph": 24.5,
-          "humidityPct": 53,
+          "windKph": 4.2,
+          "gustKph": 15.8,
+          "humidityPct": 58,
           "risk": {
-            "levelCode": 0,
-            "level": "양호",
+            "levelCode": 1,
+            "level": "주의",
             "flags": [
-              "예보상 큰 위험요소 없음"
+              "비 가능성"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-20T14:00",
+          "tempC": 0.7,
+          "apparentTempC": -2.9,
+          "precipitationProbabilityPct": 50,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 4.3,
+          "gustKph": 16.9,
+          "humidityPct": 57,
+          "risk": {
+            "levelCode": 1,
+            "level": "주의",
+            "flags": [
+              "비 가능성"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-20T15:00",
+          "tempC": 1.1,
+          "apparentTempC": -2.4,
+          "precipitationProbabilityPct": 55,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 4.4,
+          "gustKph": 17.6,
+          "humidityPct": 58,
+          "risk": {
+            "levelCode": 1,
+            "level": "주의",
+            "flags": [
+              "비 가능성"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-20T16:00",
+          "tempC": 1.0,
+          "apparentTempC": -2.5,
+          "precipitationProbabilityPct": 59,
+          "precipitationMm": 0.5,
+          "weatherCode": 53,
+          "windKph": 4.4,
+          "gustKph": 17.3,
+          "humidityPct": 62,
+          "risk": {
+            "levelCode": 1,
+            "level": "주의",
+            "flags": [
+              "비 가능성"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-20T17:00",
+          "tempC": 0.4,
+          "apparentTempC": -3.0,
+          "precipitationProbabilityPct": 62,
+          "precipitationMm": 0.5,
+          "weatherCode": 53,
+          "windKph": 4.3,
+          "gustKph": 16.2,
+          "humidityPct": 67,
+          "risk": {
+            "levelCode": 1,
+            "level": "주의",
+            "flags": [
+              "비 가능성"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-20T18:00",
+          "tempC": -0.5,
+          "apparentTempC": -3.8,
+          "precipitationProbabilityPct": 64,
+          "precipitationMm": 0.5,
+          "weatherCode": 73,
+          "windKph": 4.0,
+          "gustKph": 14.8,
+          "humidityPct": 75,
+          "risk": {
+            "levelCode": 1,
+            "level": "주의",
+            "flags": [
+              "비 가능성"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-20T19:00",
+          "tempC": -1.4,
+          "apparentTempC": -4.6,
+          "precipitationProbabilityPct": 66,
+          "precipitationMm": 0.5,
+          "weatherCode": 73,
+          "windKph": 3.8,
+          "gustKph": 13.0,
+          "humidityPct": 83,
+          "risk": {
+            "levelCode": 1,
+            "level": "주의",
+            "flags": [
+              "비 가능성"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-20T20:00",
+          "tempC": -2.2,
+          "apparentTempC": -5.3,
+          "precipitationProbabilityPct": 67,
+          "precipitationMm": 0.5,
+          "weatherCode": 73,
+          "windKph": 3.6,
+          "gustKph": 11.5,
+          "humidityPct": 91,
+          "risk": {
+            "levelCode": 1,
+            "level": "주의",
+            "flags": [
+              "비 가능성"
             ]
           }
         }
@@ -2720,61 +2716,28 @@
       "gpxUrl": null,
       "mapQuery": "왕송호수·오봉산 연계 의왕",
       "verificationDate": null,
-      "bestDay": "2026-12-12",
+      "bestDay": "2026-12-19",
       "bestScore": 100,
       "bestAdvice": "적극 추천",
       "bestReasons": [
         "강수 부담 적음",
-        "바람 무난",
-        "운동하기 좋은 기온"
+        "바람 무난"
       ],
       "weather": [
         {
-          "date": "2026-12-12",
+          "date": "2026-12-19",
           "weatherCode": 3,
           "weatherLabel": "흐림",
-          "tempMaxC": 8.0,
-          "tempMinC": -0.2,
-          "apparentMaxC": 5.1,
+          "tempMaxC": 0.6,
+          "tempMinC": -5.4,
+          "apparentMaxC": -4.3,
           "precipitationMm": 0.0,
-          "precipitationProbabilityPct": 2,
-          "windKph": 9.0,
-          "gustKph": 23.4,
+          "precipitationProbabilityPct": 7,
+          "windKph": 11.7,
+          "gustKph": 30.2,
           "uvIndex": 2.4,
-          "sunrise": "07:36",
-          "sunset": "17:14",
-          "score": 100,
-          "reasons": [
-            "강수 부담 적음",
-            "바람 무난",
-            "운동하기 좋은 기온"
-          ],
-          "advice": "적극 추천",
-          "safety": {
-            "level": "양호",
-            "levelCode": 0,
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ],
-            "recommendedStart": "06:30",
-            "sunset": "17:14",
-            "officialCheckRequired": true
-          }
-        },
-        {
-          "date": "2026-12-13",
-          "weatherCode": 3,
-          "weatherLabel": "흐림",
-          "tempMaxC": 4.4,
-          "tempMinC": -3.4,
-          "apparentMaxC": 0.0,
-          "precipitationMm": 0.0,
-          "precipitationProbabilityPct": 2,
-          "windKph": 12.0,
-          "gustKph": 25.6,
-          "uvIndex": 1.4,
-          "sunrise": "07:37",
-          "sunset": "17:15",
+          "sunrise": "07:41",
+          "sunset": "17:17",
           "score": 100,
           "reasons": [
             "강수 부담 적음",
@@ -2788,7 +2751,38 @@
               "예보상 큰 위험요소 없음"
             ],
             "recommendedStart": "06:30",
-            "sunset": "17:15",
+            "sunset": "17:17",
+            "officialCheckRequired": true
+          }
+        },
+        {
+          "date": "2026-12-20",
+          "weatherCode": 73,
+          "weatherLabel": "눈",
+          "tempMaxC": 4.3,
+          "tempMinC": -4.6,
+          "apparentMaxC": -0.1,
+          "precipitationMm": 6.0,
+          "precipitationProbabilityPct": 65,
+          "windKph": 8.8,
+          "gustKph": 21.6,
+          "uvIndex": 2.1,
+          "sunrise": "07:41",
+          "sunset": "17:17",
+          "score": 68,
+          "reasons": [
+            "비 가능성 높음",
+            "바람 무난"
+          ],
+          "advice": "추천",
+          "safety": {
+            "level": "경계",
+            "levelCode": 2,
+            "flags": [
+              "젖은 노면 주의"
+            ],
+            "recommendedStart": "06:30",
+            "sunset": "17:17",
             "officialCheckRequired": true
           }
         }
@@ -2796,303 +2790,15 @@
       "rank": 5,
       "hourly": [
         {
-          "time": "2026-12-12T05:00",
-          "tempC": 0.1,
-          "apparentTempC": -2.9,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 2,
-          "windKph": 5.4,
-          "gustKph": 12.6,
-          "humidityPct": 96,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-12T06:00",
-          "tempC": 0.1,
-          "apparentTempC": -2.9,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 2,
-          "windKph": 5.6,
-          "gustKph": 11.9,
-          "humidityPct": 95,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-12T07:00",
-          "tempC": 0.3,
-          "apparentTempC": -2.7,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 2,
-          "windKph": 5.4,
-          "gustKph": 12.2,
-          "humidityPct": 94,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-12T08:00",
-          "tempC": 0.7,
-          "apparentTempC": -2.3,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 3,
-          "windKph": 5.2,
-          "gustKph": 13.3,
-          "humidityPct": 93,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-12T09:00",
-          "tempC": 1.5,
-          "apparentTempC": -1.4,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 3,
-          "windKph": 5.0,
-          "gustKph": 14.4,
-          "humidityPct": 89,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-12T10:00",
-          "tempC": 3.1,
-          "apparentTempC": 0.2,
-          "precipitationProbabilityPct": 1,
-          "precipitationMm": 0.0,
-          "weatherCode": 2,
-          "windKph": 5.0,
-          "gustKph": 15.8,
-          "humidityPct": 82,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-12T11:00",
-          "tempC": 5.1,
-          "apparentTempC": 2.3,
-          "precipitationProbabilityPct": 2,
-          "precipitationMm": 0.0,
-          "weatherCode": 1,
-          "windKph": 5.4,
-          "gustKph": 17.3,
-          "humidityPct": 74,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-12T12:00",
-          "tempC": 6.7,
-          "apparentTempC": 3.9,
-          "precipitationProbabilityPct": 2,
-          "precipitationMm": 0.0,
-          "weatherCode": 0,
-          "windKph": 5.7,
-          "gustKph": 18.7,
-          "humidityPct": 68,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-12T13:00",
-          "tempC": 7.6,
-          "apparentTempC": 4.7,
-          "precipitationProbabilityPct": 2,
-          "precipitationMm": 0.0,
-          "weatherCode": 0,
-          "windKph": 6.5,
-          "gustKph": 20.5,
-          "humidityPct": 65,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-12T14:00",
-          "tempC": 8.1,
-          "apparentTempC": 5.1,
-          "precipitationProbabilityPct": 1,
-          "precipitationMm": 0.0,
-          "weatherCode": 0,
-          "windKph": 7.4,
-          "gustKph": 22.0,
-          "humidityPct": 63,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-12T15:00",
-          "tempC": 7.9,
-          "apparentTempC": 4.8,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 1,
-          "windKph": 8.2,
-          "gustKph": 23.0,
-          "humidityPct": 64,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-12T16:00",
-          "tempC": 6.6,
-          "apparentTempC": 3.4,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 0,
-          "windKph": 8.7,
-          "gustKph": 23.4,
-          "humidityPct": 70,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-12T17:00",
-          "tempC": 4.8,
-          "apparentTempC": 1.6,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 0,
-          "windKph": 9.0,
-          "gustKph": 23.0,
-          "humidityPct": 79,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-12T18:00",
-          "tempC": 3.3,
-          "apparentTempC": 0.1,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 0,
-          "windKph": 8.8,
-          "gustKph": 22.3,
-          "humidityPct": 88,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-12T19:00",
-          "tempC": 2.6,
-          "apparentTempC": -0.4,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 1,
-          "windKph": 7.6,
-          "gustKph": 20.9,
-          "humidityPct": 90,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-12T20:00",
-          "tempC": 2.4,
-          "apparentTempC": -0.6,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 2,
-          "windKph": 6.4,
-          "gustKph": 18.7,
-          "humidityPct": 89,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-13T05:00",
-          "tempC": -0.3,
-          "apparentTempC": -3.9,
+          "time": "2026-12-19T05:00",
+          "tempC": -5.1,
+          "apparentTempC": -9.7,
           "precipitationProbabilityPct": 0,
           "precipitationMm": 0.0,
           "weatherCode": 3,
           "windKph": 8.5,
-          "gustKph": 18.0,
-          "humidityPct": 90,
+          "gustKph": 20.2,
+          "humidityPct": 57,
           "risk": {
             "levelCode": 0,
             "level": "양호",
@@ -3102,69 +2808,15 @@
           }
         },
         {
-          "time": "2026-12-13T06:00",
-          "tempC": -0.3,
-          "apparentTempC": -3.8,
+          "time": "2026-12-19T06:00",
+          "tempC": -5.3,
+          "apparentTempC": -10.0,
           "precipitationProbabilityPct": 0,
           "precipitationMm": 0.0,
           "weatherCode": 3,
-          "windKph": 8.3,
-          "gustKph": 18.4,
-          "humidityPct": 90,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-13T07:00",
-          "tempC": -0.2,
-          "apparentTempC": -3.7,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 3,
-          "windKph": 7.9,
-          "gustKph": 18.7,
-          "humidityPct": 90,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-13T08:00",
-          "tempC": 0.0,
-          "apparentTempC": -3.5,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 3,
-          "windKph": 7.7,
-          "gustKph": 19.1,
-          "humidityPct": 88,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-13T09:00",
-          "tempC": 0.3,
-          "apparentTempC": -3.2,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 3,
-          "windKph": 7.5,
+          "windKph": 8.5,
           "gustKph": 19.8,
-          "humidityPct": 84,
+          "humidityPct": 57,
           "risk": {
             "levelCode": 0,
             "level": "양호",
@@ -3174,69 +2826,15 @@
           }
         },
         {
-          "time": "2026-12-13T10:00",
-          "tempC": 0.9,
-          "apparentTempC": -2.8,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 3,
-          "windKph": 7.6,
-          "gustKph": 20.5,
-          "humidityPct": 77,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-13T11:00",
-          "tempC": 1.7,
-          "apparentTempC": -2.1,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 3,
-          "windKph": 7.8,
-          "gustKph": 21.6,
-          "humidityPct": 69,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-13T12:00",
-          "tempC": 2.6,
-          "apparentTempC": -1.3,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 3,
-          "windKph": 8.0,
-          "gustKph": 22.3,
-          "humidityPct": 60,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-13T13:00",
-          "tempC": 3.4,
-          "apparentTempC": -0.6,
+          "time": "2026-12-19T07:00",
+          "tempC": -5.3,
+          "apparentTempC": -9.9,
           "precipitationProbabilityPct": 0,
           "precipitationMm": 0.0,
           "weatherCode": 3,
           "windKph": 8.4,
-          "gustKph": 23.4,
-          "humidityPct": 53,
+          "gustKph": 19.4,
+          "humidityPct": 55,
           "risk": {
             "levelCode": 0,
             "level": "양호",
@@ -3246,104 +2844,14 @@
           }
         },
         {
-          "time": "2026-12-13T14:00",
-          "tempC": 4.1,
-          "apparentTempC": -0.1,
+          "time": "2026-12-19T08:00",
+          "tempC": -5.0,
+          "apparentTempC": -9.7,
           "precipitationProbabilityPct": 0,
           "precipitationMm": 0.0,
           "weatherCode": 3,
-          "windKph": 8.8,
-          "gustKph": 24.1,
-          "humidityPct": 47,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-13T15:00",
-          "tempC": 4.4,
-          "apparentTempC": 0.0,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 3,
-          "windKph": 9.2,
-          "gustKph": 24.8,
-          "humidityPct": 45,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-13T16:00",
-          "tempC": 4.3,
-          "apparentTempC": -0.1,
-          "precipitationProbabilityPct": 0,
-          "precipitationMm": 0.0,
-          "weatherCode": 3,
-          "windKph": 9.6,
-          "gustKph": 25.2,
-          "humidityPct": 44,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-13T17:00",
-          "tempC": 3.9,
-          "apparentTempC": -0.5,
-          "precipitationProbabilityPct": 1,
-          "precipitationMm": 0.0,
-          "weatherCode": 3,
-          "windKph": 10.1,
-          "gustKph": 25.6,
-          "humidityPct": 45,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-13T18:00",
-          "tempC": 3.4,
-          "apparentTempC": -1.1,
-          "precipitationProbabilityPct": 1,
-          "precipitationMm": 0.0,
-          "weatherCode": 3,
-          "windKph": 10.5,
-          "gustKph": 25.6,
-          "humidityPct": 48,
-          "risk": {
-            "levelCode": 0,
-            "level": "양호",
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ]
-          }
-        },
-        {
-          "time": "2026-12-13T19:00",
-          "tempC": 2.7,
-          "apparentTempC": -1.9,
-          "precipitationProbabilityPct": 1,
-          "precipitationMm": 0.0,
-          "weatherCode": 3,
-          "windKph": 11.1,
-          "gustKph": 25.6,
+          "windKph": 8.3,
+          "gustKph": 19.4,
           "humidityPct": 51,
           "risk": {
             "levelCode": 0,
@@ -3354,20 +2862,506 @@
           }
         },
         {
-          "time": "2026-12-13T20:00",
-          "tempC": 2.0,
-          "apparentTempC": -2.7,
-          "precipitationProbabilityPct": 2,
+          "time": "2026-12-19T09:00",
+          "tempC": -4.4,
+          "apparentTempC": -9.1,
+          "precipitationProbabilityPct": 0,
           "precipitationMm": 0.0,
           "weatherCode": 3,
-          "windKph": 11.5,
-          "gustKph": 25.6,
-          "humidityPct": 54,
+          "windKph": 8.3,
+          "gustKph": 20.2,
+          "humidityPct": 47,
           "risk": {
             "levelCode": 0,
             "level": "양호",
             "flags": [
               "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-19T10:00",
+          "tempC": -3.4,
+          "apparentTempC": -8.2,
+          "precipitationProbabilityPct": 0,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 8.6,
+          "gustKph": 21.6,
+          "humidityPct": 44,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-19T11:00",
+          "tempC": -2.2,
+          "apparentTempC": -7.0,
+          "precipitationProbabilityPct": 0,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 9.1,
+          "gustKph": 23.8,
+          "humidityPct": 41,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-19T12:00",
+          "tempC": -1.1,
+          "apparentTempC": -5.9,
+          "precipitationProbabilityPct": 0,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 9.5,
+          "gustKph": 25.6,
+          "humidityPct": 38,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-19T13:00",
+          "tempC": -0.3,
+          "apparentTempC": -5.2,
+          "precipitationProbabilityPct": 0,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 9.7,
+          "gustKph": 26.6,
+          "humidityPct": 37,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-19T14:00",
+          "tempC": 0.3,
+          "apparentTempC": -4.6,
+          "precipitationProbabilityPct": 0,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 9.7,
+          "gustKph": 27.0,
+          "humidityPct": 37,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-19T15:00",
+          "tempC": 0.6,
+          "apparentTempC": -4.3,
+          "precipitationProbabilityPct": 0,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 9.8,
+          "gustKph": 27.0,
+          "humidityPct": 37,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-19T16:00",
+          "tempC": 0.3,
+          "apparentTempC": -4.7,
+          "precipitationProbabilityPct": 1,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 10.4,
+          "gustKph": 26.3,
+          "humidityPct": 38,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-19T17:00",
+          "tempC": -0.3,
+          "apparentTempC": -5.3,
+          "precipitationProbabilityPct": 1,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 11.2,
+          "gustKph": 25.2,
+          "humidityPct": 39,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-19T18:00",
+          "tempC": -0.8,
+          "apparentTempC": -6.0,
+          "precipitationProbabilityPct": 2,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 11.7,
+          "gustKph": 24.5,
+          "humidityPct": 39,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-19T19:00",
+          "tempC": -1.2,
+          "apparentTempC": -6.3,
+          "precipitationProbabilityPct": 2,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 11.4,
+          "gustKph": 24.5,
+          "humidityPct": 40,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-19T20:00",
+          "tempC": -1.7,
+          "apparentTempC": -6.7,
+          "precipitationProbabilityPct": 2,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 10.8,
+          "gustKph": 24.5,
+          "humidityPct": 41,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-20T05:00",
+          "tempC": -4.6,
+          "apparentTempC": -8.9,
+          "precipitationProbabilityPct": 8,
+          "precipitationMm": 0.0,
+          "weatherCode": 0,
+          "windKph": 7.6,
+          "gustKph": 16.2,
+          "humidityPct": 65,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-20T06:00",
+          "tempC": -4.4,
+          "apparentTempC": -8.7,
+          "precipitationProbabilityPct": 11,
+          "precipitationMm": 0.0,
+          "weatherCode": 0,
+          "windKph": 7.6,
+          "gustKph": 15.8,
+          "humidityPct": 66,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-20T07:00",
+          "tempC": -2.6,
+          "apparentTempC": -6.9,
+          "precipitationProbabilityPct": 13,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 7.7,
+          "gustKph": 17.3,
+          "humidityPct": 62,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-20T08:00",
+          "tempC": -2.0,
+          "apparentTempC": -6.2,
+          "precipitationProbabilityPct": 15,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 7.6,
+          "gustKph": 17.3,
+          "humidityPct": 61,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-20T09:00",
+          "tempC": -1.3,
+          "apparentTempC": -5.5,
+          "precipitationProbabilityPct": 18,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 7.6,
+          "gustKph": 17.3,
+          "humidityPct": 61,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-20T10:00",
+          "tempC": -0.5,
+          "apparentTempC": -4.6,
+          "precipitationProbabilityPct": 23,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 7.4,
+          "gustKph": 17.6,
+          "humidityPct": 59,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-20T11:00",
+          "tempC": 0.5,
+          "apparentTempC": -3.6,
+          "precipitationProbabilityPct": 28,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 7.0,
+          "gustKph": 18.4,
+          "humidityPct": 58,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-20T12:00",
+          "tempC": 1.5,
+          "apparentTempC": -2.4,
+          "precipitationProbabilityPct": 34,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 6.5,
+          "gustKph": 19.4,
+          "humidityPct": 56,
+          "risk": {
+            "levelCode": 0,
+            "level": "양호",
+            "flags": [
+              "예보상 큰 위험요소 없음"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-20T13:00",
+          "tempC": 2.4,
+          "apparentTempC": -1.4,
+          "precipitationProbabilityPct": 40,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 6.2,
+          "gustKph": 20.2,
+          "humidityPct": 55,
+          "risk": {
+            "levelCode": 1,
+            "level": "주의",
+            "flags": [
+              "비 가능성"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-20T14:00",
+          "tempC": 3.2,
+          "apparentTempC": -0.5,
+          "precipitationProbabilityPct": 46,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 6.0,
+          "gustKph": 20.5,
+          "humidityPct": 54,
+          "risk": {
+            "levelCode": 1,
+            "level": "주의",
+            "flags": [
+              "비 가능성"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-20T15:00",
+          "tempC": 3.5,
+          "apparentTempC": -0.1,
+          "precipitationProbabilityPct": 51,
+          "precipitationMm": 0.0,
+          "weatherCode": 3,
+          "windKph": 6.0,
+          "gustKph": 20.9,
+          "humidityPct": 56,
+          "risk": {
+            "levelCode": 1,
+            "level": "주의",
+            "flags": [
+              "비 가능성"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-20T16:00",
+          "tempC": 3.4,
+          "apparentTempC": -0.1,
+          "precipitationProbabilityPct": 54,
+          "precipitationMm": 0.6,
+          "weatherCode": 73,
+          "windKph": 6.1,
+          "gustKph": 20.5,
+          "humidityPct": 59,
+          "risk": {
+            "levelCode": 1,
+            "level": "주의",
+            "flags": [
+              "비 가능성"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-20T17:00",
+          "tempC": 3.0,
+          "apparentTempC": -0.5,
+          "precipitationProbabilityPct": 57,
+          "precipitationMm": 0.6,
+          "weatherCode": 73,
+          "windKph": 6.2,
+          "gustKph": 19.8,
+          "humidityPct": 65,
+          "risk": {
+            "levelCode": 1,
+            "level": "주의",
+            "flags": [
+              "비 가능성"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-20T18:00",
+          "tempC": 2.3,
+          "apparentTempC": -1.1,
+          "precipitationProbabilityPct": 59,
+          "precipitationMm": 0.6,
+          "weatherCode": 73,
+          "windKph": 6.4,
+          "gustKph": 18.7,
+          "humidityPct": 73,
+          "risk": {
+            "levelCode": 1,
+            "level": "주의",
+            "flags": [
+              "비 가능성"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-20T19:00",
+          "tempC": 1.5,
+          "apparentTempC": -1.8,
+          "precipitationProbabilityPct": 61,
+          "precipitationMm": 0.6,
+          "weatherCode": 73,
+          "windKph": 6.7,
+          "gustKph": 17.6,
+          "humidityPct": 83,
+          "risk": {
+            "levelCode": 1,
+            "level": "주의",
+            "flags": [
+              "비 가능성"
+            ]
+          }
+        },
+        {
+          "time": "2026-12-20T20:00",
+          "tempC": 0.8,
+          "apparentTempC": -2.4,
+          "precipitationProbabilityPct": 62,
+          "precipitationMm": 0.6,
+          "weatherCode": 73,
+          "windKph": 7.0,
+          "gustKph": 16.9,
+          "humidityPct": 92,
+          "risk": {
+            "levelCode": 1,
+            "level": "주의",
+            "flags": [
+              "비 가능성"
             ]
           }
         }
@@ -3394,7 +3388,7 @@
       "gpxUrl": null,
       "mapQuery": "광교산 형제봉 왕복 수원·광교",
       "verificationDate": null,
-      "bestDay": "2026-12-12",
+      "bestDay": "2026-12-19",
       "bestScore": 100,
       "bestAdvice": "적극 추천",
       "bestReasons": [
@@ -3403,19 +3397,19 @@
       ],
       "weather": [
         {
-          "date": "2026-12-12",
+          "date": "2026-12-19",
           "weatherCode": 3,
           "weatherLabel": "흐림",
-          "tempMaxC": 6.9,
-          "tempMinC": -1.5,
-          "apparentMaxC": 3.8,
+          "tempMaxC": -0.9,
+          "tempMinC": -6.9,
+          "apparentMaxC": -5.9,
           "precipitationMm": 0.0,
-          "precipitationProbabilityPct": 2,
-          "windKph": 9.6,
-          "gustKph": 21.6,
+          "precipitationProbabilityPct": 7,
+          "windKph": 10.7,
+          "gustKph": 28.8,
           "uvIndex": 2.4,
-          "sunrise": "07:35",
-          "sunset": "17:14",
+          "sunrise": "07:40",
+          "sunset": "17:16",
           "score": 100,
           "reasons": [
             "강수 부담 적음",
@@ -3429,38 +3423,38 @@
               "예보상 큰 위험요소 없음"
             ],
             "recommendedStart": "06:30",
-            "sunset": "17:14",
+            "sunset": "17:16",
             "officialCheckRequired": true
           }
         },
         {
-          "date": "2026-12-13",
-          "weatherCode": 3,
-          "weatherLabel": "흐림",
-          "tempMaxC": 3.1,
-          "tempMinC": -4.3,
+          "date": "2026-12-20",
+          "weatherCode": 73,
+          "weatherLabel": "눈",
+          "tempMaxC": 3.2,
+          "tempMinC": -6.1,
           "apparentMaxC": -1.4,
-          "precipitationMm": 0.0,
-          "precipitationProbabilityPct": 2,
-          "windKph": 11.2,
-          "gustKph": 25.6,
-          "uvIndex": 1.3,
-          "sunrise": "07:36",
-          "sunset": "17:14",
-          "score": 100,
+          "precipitationMm": 5.2,
+          "precipitationProbabilityPct": 65,
+          "windKph": 8.3,
+          "gustKph": 22.3,
+          "uvIndex": 2.1,
+          "sunrise": "07:41",
+          "sunset": "17:17",
+          "score": 62,
           "reasons": [
-            "강수 부담 적음",
+            "비 가능성 높음",
             "바람 무난"
           ],
-          "advice": "적극 추천",
+          "advice": "조건부 추천",
           "safety": {
-            "level": "양호",
-            "levelCode": 0,
+            "level": "경계",
+            "levelCode": 2,
             "flags": [
-              "예보상 큰 위험요소 없음"
+              "젖은 노면 주의"
             ],
             "recommendedStart": "06:30",
-            "sunset": "17:14",
+            "sunset": "17:17",
             "officialCheckRequired": true
           }
         }
@@ -3485,61 +3479,28 @@
       "gpxUrl": null,
       "mapQuery": "칠보산 능선 순환 수원·화성",
       "verificationDate": null,
-      "bestDay": "2026-12-12",
+      "bestDay": "2026-12-19",
       "bestScore": 100,
       "bestAdvice": "적극 추천",
       "bestReasons": [
         "강수 부담 적음",
-        "바람 무난",
-        "운동하기 좋은 기온"
+        "바람 무난"
       ],
       "weather": [
         {
-          "date": "2026-12-12",
+          "date": "2026-12-19",
           "weatherCode": 3,
           "weatherLabel": "흐림",
-          "tempMaxC": 8.4,
-          "tempMinC": -0.4,
-          "apparentMaxC": 4.9,
+          "tempMaxC": 0.9,
+          "tempMinC": -5.7,
+          "apparentMaxC": -4.0,
           "precipitationMm": 0.0,
-          "precipitationProbabilityPct": 2,
-          "windKph": 10.7,
+          "precipitationProbabilityPct": 7,
+          "windKph": 10.2,
           "gustKph": 25.6,
           "uvIndex": 2.4,
-          "sunrise": "07:36",
-          "sunset": "17:15",
-          "score": 100,
-          "reasons": [
-            "강수 부담 적음",
-            "바람 무난",
-            "운동하기 좋은 기온"
-          ],
-          "advice": "적극 추천",
-          "safety": {
-            "level": "양호",
-            "levelCode": 0,
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ],
-            "recommendedStart": "06:30",
-            "sunset": "17:15",
-            "officialCheckRequired": true
-          }
-        },
-        {
-          "date": "2026-12-13",
-          "weatherCode": 3,
-          "weatherLabel": "흐림",
-          "tempMaxC": 5.1,
-          "tempMinC": -2.6,
-          "apparentMaxC": 0.5,
-          "precipitationMm": 0.0,
-          "precipitationProbabilityPct": 2,
-          "windKph": 12.2,
-          "gustKph": 26.3,
-          "uvIndex": 1.4,
-          "sunrise": "07:37",
-          "sunset": "17:15",
+          "sunrise": "07:41",
+          "sunset": "17:17",
           "score": 100,
           "reasons": [
             "강수 부담 적음",
@@ -3553,7 +3514,38 @@
               "예보상 큰 위험요소 없음"
             ],
             "recommendedStart": "06:30",
-            "sunset": "17:15",
+            "sunset": "17:17",
+            "officialCheckRequired": true
+          }
+        },
+        {
+          "date": "2026-12-20",
+          "weatherCode": 73,
+          "weatherLabel": "눈",
+          "tempMaxC": 5.1,
+          "tempMinC": -4.8,
+          "apparentMaxC": -0.2,
+          "precipitationMm": 6.2,
+          "precipitationProbabilityPct": 65,
+          "windKph": 9.8,
+          "gustKph": 20.2,
+          "uvIndex": 2.1,
+          "sunrise": "07:41",
+          "sunset": "17:17",
+          "score": 63,
+          "reasons": [
+            "비 가능성 높음",
+            "바람 무난"
+          ],
+          "advice": "조건부 추천",
+          "safety": {
+            "level": "경계",
+            "levelCode": 2,
+            "flags": [
+              "젖은 노면 주의"
+            ],
+            "recommendedStart": "06:30",
+            "sunset": "17:17",
             "officialCheckRequired": true
           }
         }
@@ -3578,61 +3570,28 @@
       "gpxUrl": null,
       "mapQuery": "석성산·할미산성 순환 용인",
       "verificationDate": null,
-      "bestDay": "2026-12-12",
+      "bestDay": "2026-12-19",
       "bestScore": 100,
       "bestAdvice": "적극 추천",
       "bestReasons": [
         "강수 부담 적음",
-        "바람 무난",
-        "운동하기 좋은 기온"
+        "바람 무난"
       ],
       "weather": [
         {
-          "date": "2026-12-12",
+          "date": "2026-12-19",
           "weatherCode": 3,
           "weatherLabel": "흐림",
-          "tempMaxC": 7.7,
-          "tempMinC": -0.7,
-          "apparentMaxC": 4.6,
+          "tempMaxC": -0.7,
+          "tempMinC": -7.1,
+          "apparentMaxC": -5.7,
           "precipitationMm": 0.0,
-          "precipitationProbabilityPct": 2,
-          "windKph": 9.7,
-          "gustKph": 23.0,
-          "uvIndex": 2.5,
-          "sunrise": "07:35",
-          "sunset": "17:14",
-          "score": 100,
-          "reasons": [
-            "강수 부담 적음",
-            "바람 무난",
-            "운동하기 좋은 기온"
-          ],
-          "advice": "적극 추천",
-          "safety": {
-            "level": "양호",
-            "levelCode": 0,
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ],
-            "recommendedStart": "06:30",
-            "sunset": "17:14",
-            "officialCheckRequired": true
-          }
-        },
-        {
-          "date": "2026-12-13",
-          "weatherCode": 3,
-          "weatherLabel": "흐림",
-          "tempMaxC": 3.8,
-          "tempMinC": -3.7,
-          "apparentMaxC": -0.8,
-          "precipitationMm": 0.0,
-          "precipitationProbabilityPct": 2,
-          "windKph": 10.6,
-          "gustKph": 25.9,
-          "uvIndex": 1.3,
-          "sunrise": "07:36",
-          "sunset": "17:14",
+          "precipitationProbabilityPct": 11,
+          "windKph": 11.2,
+          "gustKph": 28.1,
+          "uvIndex": 2.3,
+          "sunrise": "07:40",
+          "sunset": "17:16",
           "score": 100,
           "reasons": [
             "강수 부담 적음",
@@ -3646,7 +3605,38 @@
               "예보상 큰 위험요소 없음"
             ],
             "recommendedStart": "06:30",
-            "sunset": "17:14",
+            "sunset": "17:16",
+            "officialCheckRequired": true
+          }
+        },
+        {
+          "date": "2026-12-20",
+          "weatherCode": 73,
+          "weatherLabel": "눈",
+          "tempMaxC": 3.9,
+          "tempMinC": -5.4,
+          "apparentMaxC": -1.3,
+          "precipitationMm": 7.0,
+          "precipitationProbabilityPct": 68,
+          "windKph": 10.0,
+          "gustKph": 22.7,
+          "uvIndex": 2.1,
+          "sunrise": "07:40",
+          "sunset": "17:16",
+          "score": 61,
+          "reasons": [
+            "비 가능성 높음",
+            "바람 무난"
+          ],
+          "advice": "조건부 추천",
+          "safety": {
+            "level": "경계",
+            "levelCode": 2,
+            "flags": [
+              "젖은 노면 주의"
+            ],
+            "recommendedStart": "06:30",
+            "sunset": "17:16",
             "officialCheckRequired": true
           }
         }
@@ -3671,7 +3661,7 @@
       "gpxUrl": null,
       "mapQuery": "청계산 옛골·매봉 순환 성남·서울",
       "verificationDate": null,
-      "bestDay": "2026-12-12",
+      "bestDay": "2026-12-19",
       "bestScore": 100,
       "bestAdvice": "적극 추천",
       "bestReasons": [
@@ -3680,19 +3670,19 @@
       ],
       "weather": [
         {
-          "date": "2026-12-12",
+          "date": "2026-12-19",
           "weatherCode": 3,
           "weatherLabel": "흐림",
-          "tempMaxC": 5.4,
-          "tempMinC": -3.0,
-          "apparentMaxC": 2.2,
+          "tempMaxC": -2.4,
+          "tempMinC": -8.4,
+          "apparentMaxC": -7.3,
           "precipitationMm": 0.0,
-          "precipitationProbabilityPct": 2,
-          "windKph": 9.1,
-          "gustKph": 20.5,
+          "precipitationProbabilityPct": 4,
+          "windKph": 9.4,
+          "gustKph": 28.1,
           "uvIndex": 2.4,
-          "sunrise": "07:36",
-          "sunset": "17:13",
+          "sunrise": "07:41",
+          "sunset": "17:16",
           "score": 100,
           "reasons": [
             "강수 부담 적음",
@@ -3706,38 +3696,38 @@
               "예보상 큰 위험요소 없음"
             ],
             "recommendedStart": "06:30",
-            "sunset": "17:13",
+            "sunset": "17:16",
             "officialCheckRequired": true
           }
         },
         {
-          "date": "2026-12-13",
-          "weatherCode": 3,
-          "weatherLabel": "흐림",
-          "tempMaxC": 1.4,
-          "tempMinC": -5.7,
-          "apparentMaxC": -3.1,
-          "precipitationMm": 0.0,
-          "precipitationProbabilityPct": 0,
-          "windKph": 10.4,
-          "gustKph": 24.8,
-          "uvIndex": 1.4,
-          "sunrise": "07:37",
-          "sunset": "17:14",
-          "score": 100,
+          "date": "2026-12-20",
+          "weatherCode": 73,
+          "weatherLabel": "눈",
+          "tempMaxC": 1.9,
+          "tempMinC": -7.5,
+          "apparentMaxC": -2.4,
+          "precipitationMm": 5.2,
+          "precipitationProbabilityPct": 67,
+          "windKph": 6.4,
+          "gustKph": 19.8,
+          "uvIndex": 2.1,
+          "sunrise": "07:41",
+          "sunset": "17:16",
+          "score": 62,
           "reasons": [
-            "강수 부담 적음",
+            "비 가능성 높음",
             "바람 무난"
           ],
-          "advice": "적극 추천",
+          "advice": "조건부 추천",
           "safety": {
-            "level": "양호",
-            "levelCode": 0,
+            "level": "경계",
+            "levelCode": 2,
             "flags": [
-              "예보상 큰 위험요소 없음"
+              "젖은 노면 주의"
             ],
             "recommendedStart": "06:30",
-            "sunset": "17:14",
+            "sunset": "17:16",
             "officialCheckRequired": true
           }
         }
@@ -3762,61 +3752,28 @@
       "gpxUrl": null,
       "mapQuery": "왕송호수·오봉산 연계 의왕",
       "verificationDate": null,
-      "bestDay": "2026-12-12",
+      "bestDay": "2026-12-19",
       "bestScore": 100,
       "bestAdvice": "적극 추천",
       "bestReasons": [
         "강수 부담 적음",
-        "바람 무난",
-        "운동하기 좋은 기온"
+        "바람 무난"
       ],
       "weather": [
         {
-          "date": "2026-12-12",
+          "date": "2026-12-19",
           "weatherCode": 3,
           "weatherLabel": "흐림",
-          "tempMaxC": 8.0,
-          "tempMinC": -0.2,
-          "apparentMaxC": 5.1,
+          "tempMaxC": 0.6,
+          "tempMinC": -5.4,
+          "apparentMaxC": -4.3,
           "precipitationMm": 0.0,
-          "precipitationProbabilityPct": 2,
-          "windKph": 9.0,
-          "gustKph": 23.4,
+          "precipitationProbabilityPct": 7,
+          "windKph": 11.7,
+          "gustKph": 30.2,
           "uvIndex": 2.4,
-          "sunrise": "07:36",
-          "sunset": "17:14",
-          "score": 100,
-          "reasons": [
-            "강수 부담 적음",
-            "바람 무난",
-            "운동하기 좋은 기온"
-          ],
-          "advice": "적극 추천",
-          "safety": {
-            "level": "양호",
-            "levelCode": 0,
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ],
-            "recommendedStart": "06:30",
-            "sunset": "17:14",
-            "officialCheckRequired": true
-          }
-        },
-        {
-          "date": "2026-12-13",
-          "weatherCode": 3,
-          "weatherLabel": "흐림",
-          "tempMaxC": 4.4,
-          "tempMinC": -3.4,
-          "apparentMaxC": 0.0,
-          "precipitationMm": 0.0,
-          "precipitationProbabilityPct": 2,
-          "windKph": 12.0,
-          "gustKph": 25.6,
-          "uvIndex": 1.4,
-          "sunrise": "07:37",
-          "sunset": "17:15",
+          "sunrise": "07:41",
+          "sunset": "17:17",
           "score": 100,
           "reasons": [
             "강수 부담 적음",
@@ -3830,7 +3787,38 @@
               "예보상 큰 위험요소 없음"
             ],
             "recommendedStart": "06:30",
-            "sunset": "17:15",
+            "sunset": "17:17",
+            "officialCheckRequired": true
+          }
+        },
+        {
+          "date": "2026-12-20",
+          "weatherCode": 73,
+          "weatherLabel": "눈",
+          "tempMaxC": 4.3,
+          "tempMinC": -4.6,
+          "apparentMaxC": -0.1,
+          "precipitationMm": 6.0,
+          "precipitationProbabilityPct": 65,
+          "windKph": 8.8,
+          "gustKph": 21.6,
+          "uvIndex": 2.1,
+          "sunrise": "07:41",
+          "sunset": "17:17",
+          "score": 68,
+          "reasons": [
+            "비 가능성 높음",
+            "바람 무난"
+          ],
+          "advice": "추천",
+          "safety": {
+            "level": "경계",
+            "levelCode": 2,
+            "flags": [
+              "젖은 노면 주의"
+            ],
+            "recommendedStart": "06:30",
+            "sunset": "17:17",
             "officialCheckRequired": true
           }
         }
@@ -3855,7 +3843,7 @@
       "gpxUrl": null,
       "mapQuery": "수리산 태을봉·슬기봉 순환 군포·안양",
       "verificationDate": null,
-      "bestDay": "2026-12-12",
+      "bestDay": "2026-12-19",
       "bestScore": 100,
       "bestAdvice": "적극 추천",
       "bestReasons": [
@@ -3864,19 +3852,19 @@
       ],
       "weather": [
         {
-          "date": "2026-12-12",
+          "date": "2026-12-19",
           "weatherCode": 3,
           "weatherLabel": "흐림",
-          "tempMaxC": 6.9,
-          "tempMinC": -1.3,
-          "apparentMaxC": 3.8,
+          "tempMaxC": -0.5,
+          "tempMinC": -6.4,
+          "apparentMaxC": -5.5,
           "precipitationMm": 0.0,
-          "precipitationProbabilityPct": 2,
-          "windKph": 9.0,
-          "gustKph": 23.4,
+          "precipitationProbabilityPct": 7,
+          "windKph": 11.7,
+          "gustKph": 30.2,
           "uvIndex": 2.4,
-          "sunrise": "07:36",
-          "sunset": "17:14",
+          "sunrise": "07:41",
+          "sunset": "17:17",
           "score": 100,
           "reasons": [
             "강수 부담 적음",
@@ -3890,38 +3878,40 @@
               "예보상 큰 위험요소 없음"
             ],
             "recommendedStart": "06:30",
-            "sunset": "17:14",
+            "sunset": "17:17",
             "officialCheckRequired": true
           }
         },
         {
-          "date": "2026-12-13",
-          "weatherCode": 3,
-          "weatherLabel": "흐림",
-          "tempMaxC": 3.3,
-          "tempMinC": -4.4,
-          "apparentMaxC": -1.1,
-          "precipitationMm": 0.0,
-          "precipitationProbabilityPct": 2,
-          "windKph": 12.0,
-          "gustKph": 25.6,
-          "uvIndex": 1.4,
-          "sunrise": "07:37",
-          "sunset": "17:15",
-          "score": 100,
+          "date": "2026-12-20",
+          "weatherCode": 73,
+          "weatherLabel": "눈",
+          "tempMaxC": 3.2,
+          "tempMinC": -5.7,
+          "apparentMaxC": -1.3,
+          "precipitationMm": 6.0,
+          "precipitationProbabilityPct": 65,
+          "windKph": 8.8,
+          "gustKph": 21.6,
+          "uvIndex": 2.1,
+          "sunrise": "07:42",
+          "sunset": "17:17",
+          "score": 46,
           "reasons": [
-            "강수 부담 적음",
-            "바람 무난"
+            "비 가능성 높음",
+            "바람 무난",
+            "젖은 암릉 위험"
           ],
-          "advice": "적극 추천",
+          "advice": "짧은 대체 코스 권장",
           "safety": {
-            "level": "양호",
-            "levelCode": 0,
+            "level": "위험",
+            "levelCode": 3,
             "flags": [
-              "예보상 큰 위험요소 없음"
+              "젖은 노면 주의",
+              "암릉·바위 미끄럼"
             ],
             "recommendedStart": "06:30",
-            "sunset": "17:15",
+            "sunset": "17:17",
             "officialCheckRequired": true
           }
         }
@@ -3946,7 +3936,7 @@
       "gpxUrl": null,
       "mapQuery": "관악산 사당·연주대 서울·과천",
       "verificationDate": null,
-      "bestDay": "2026-12-12",
+      "bestDay": "2026-12-19",
       "bestScore": 100,
       "bestAdvice": "적극 추천",
       "bestReasons": [
@@ -3955,19 +3945,19 @@
       ],
       "weather": [
         {
-          "date": "2026-12-12",
+          "date": "2026-12-19",
           "weatherCode": 3,
           "weatherLabel": "흐림",
-          "tempMaxC": 5.1,
-          "tempMinC": -3.1,
-          "apparentMaxC": 1.9,
+          "tempMaxC": -2.4,
+          "tempMinC": -8.2,
+          "apparentMaxC": -7.3,
           "precipitationMm": 0.0,
-          "precipitationProbabilityPct": 2,
-          "windKph": 8.5,
-          "gustKph": 22.0,
+          "precipitationProbabilityPct": 4,
+          "windKph": 10.5,
+          "gustKph": 29.9,
           "uvIndex": 2.4,
-          "sunrise": "07:36",
-          "sunset": "17:14",
+          "sunrise": "07:41",
+          "sunset": "17:16",
           "score": 100,
           "reasons": [
             "강수 부담 적음",
@@ -3981,38 +3971,40 @@
               "예보상 큰 위험요소 없음"
             ],
             "recommendedStart": "06:30",
-            "sunset": "17:14",
+            "sunset": "17:16",
             "officialCheckRequired": true
           }
         },
         {
-          "date": "2026-12-13",
-          "weatherCode": 3,
-          "weatherLabel": "흐림",
-          "tempMaxC": 1.3,
-          "tempMinC": -6.2,
-          "apparentMaxC": -3.2,
-          "precipitationMm": 0.0,
-          "precipitationProbabilityPct": 0,
-          "windKph": 10.7,
-          "gustKph": 25.6,
-          "uvIndex": 1.4,
-          "sunrise": "07:37",
-          "sunset": "17:14",
-          "score": 100,
+          "date": "2026-12-20",
+          "weatherCode": 73,
+          "weatherLabel": "눈",
+          "tempMaxC": 1.5,
+          "tempMinC": -7.6,
+          "apparentMaxC": -2.8,
+          "precipitationMm": 5.2,
+          "precipitationProbabilityPct": 67,
+          "windKph": 6.8,
+          "gustKph": 20.5,
+          "uvIndex": 2.1,
+          "sunrise": "07:42",
+          "sunset": "17:17",
+          "score": 47,
           "reasons": [
-            "강수 부담 적음",
-            "바람 무난"
+            "비 가능성 높음",
+            "바람 무난",
+            "젖은 암릉 위험"
           ],
-          "advice": "적극 추천",
+          "advice": "짧은 대체 코스 권장",
           "safety": {
-            "level": "양호",
-            "levelCode": 0,
+            "level": "위험",
+            "levelCode": 3,
             "flags": [
-              "예보상 큰 위험요소 없음"
+              "젖은 노면 주의",
+              "암릉·바위 미끄럼"
             ],
             "recommendedStart": "06:30",
-            "sunset": "17:14",
+            "sunset": "17:17",
             "officialCheckRequired": true
           }
         }
@@ -4037,61 +4029,28 @@
       "gpxUrl": null,
       "mapQuery": "불곡산·영장산 연계 성남·분당",
       "verificationDate": null,
-      "bestDay": "2026-12-12",
+      "bestDay": "2026-12-19",
       "bestScore": 100,
       "bestAdvice": "적극 추천",
       "bestReasons": [
         "강수 부담 적음",
-        "바람 무난",
-        "운동하기 좋은 기온"
+        "바람 무난"
       ],
       "weather": [
         {
-          "date": "2026-12-12",
+          "date": "2026-12-19",
           "weatherCode": 3,
           "weatherLabel": "흐림",
-          "tempMaxC": 8.3,
-          "tempMinC": -0.3,
-          "apparentMaxC": 5.4,
+          "tempMaxC": 0.1,
+          "tempMinC": -6.1,
+          "apparentMaxC": -4.8,
           "precipitationMm": 0.0,
-          "precipitationProbabilityPct": 2,
-          "windKph": 9.6,
-          "gustKph": 20.5,
-          "uvIndex": 2.5,
-          "sunrise": "07:35",
-          "sunset": "17:13",
-          "score": 100,
-          "reasons": [
-            "강수 부담 적음",
-            "바람 무난",
-            "운동하기 좋은 기온"
-          ],
-          "advice": "적극 추천",
-          "safety": {
-            "level": "양호",
-            "levelCode": 0,
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ],
-            "recommendedStart": "06:30",
-            "sunset": "17:13",
-            "officialCheckRequired": true
-          }
-        },
-        {
-          "date": "2026-12-13",
-          "weatherCode": 3,
-          "weatherLabel": "흐림",
-          "tempMaxC": 4.2,
-          "tempMinC": -3.1,
-          "apparentMaxC": -0.2,
-          "precipitationMm": 0.0,
-          "precipitationProbabilityPct": 2,
-          "windKph": 10.4,
-          "gustKph": 24.1,
-          "uvIndex": 1.3,
-          "sunrise": "07:36",
-          "sunset": "17:14",
+          "precipitationProbabilityPct": 11,
+          "windKph": 9.9,
+          "gustKph": 27.4,
+          "uvIndex": 2.3,
+          "sunrise": "07:40",
+          "sunset": "17:16",
           "score": 100,
           "reasons": [
             "강수 부담 적음",
@@ -4105,7 +4064,38 @@
               "예보상 큰 위험요소 없음"
             ],
             "recommendedStart": "06:30",
-            "sunset": "17:14",
+            "sunset": "17:16",
+            "officialCheckRequired": true
+          }
+        },
+        {
+          "date": "2026-12-20",
+          "weatherCode": 73,
+          "weatherLabel": "눈",
+          "tempMaxC": 4.5,
+          "tempMinC": -4.9,
+          "apparentMaxC": -0.0,
+          "precipitationMm": 5.8,
+          "precipitationProbabilityPct": 68,
+          "windKph": 7.2,
+          "gustKph": 19.8,
+          "uvIndex": 2.1,
+          "sunrise": "07:41",
+          "sunset": "17:16",
+          "score": 59,
+          "reasons": [
+            "비 가능성 높음",
+            "바람 무난"
+          ],
+          "advice": "조건부 추천",
+          "safety": {
+            "level": "경계",
+            "levelCode": 2,
+            "flags": [
+              "젖은 노면 주의"
+            ],
+            "recommendedStart": "06:30",
+            "sunset": "17:16",
             "officialCheckRequired": true
           }
         }
@@ -4130,7 +4120,7 @@
       "gpxUrl": null,
       "mapQuery": "광교산 시루봉 종주 수원·용인",
       "verificationDate": null,
-      "bestDay": "2026-12-12",
+      "bestDay": "2026-12-19",
       "bestScore": 100,
       "bestAdvice": "적극 추천",
       "bestReasons": [
@@ -4139,19 +4129,19 @@
       ],
       "weather": [
         {
-          "date": "2026-12-12",
+          "date": "2026-12-19",
           "weatherCode": 3,
           "weatherLabel": "흐림",
-          "tempMaxC": 6.4,
-          "tempMinC": -2.0,
-          "apparentMaxC": 3.3,
+          "tempMaxC": -1.4,
+          "tempMinC": -7.3,
+          "apparentMaxC": -6.4,
           "precipitationMm": 0.0,
-          "precipitationProbabilityPct": 2,
-          "windKph": 9.6,
-          "gustKph": 21.6,
+          "precipitationProbabilityPct": 7,
+          "windKph": 10.7,
+          "gustKph": 28.8,
           "uvIndex": 2.4,
-          "sunrise": "07:36",
-          "sunset": "17:14",
+          "sunrise": "07:41",
+          "sunset": "17:16",
           "score": 100,
           "reasons": [
             "강수 부담 적음",
@@ -4165,38 +4155,38 @@
               "예보상 큰 위험요소 없음"
             ],
             "recommendedStart": "06:30",
-            "sunset": "17:14",
+            "sunset": "17:16",
             "officialCheckRequired": true
           }
         },
         {
-          "date": "2026-12-13",
-          "weatherCode": 3,
-          "weatherLabel": "흐림",
-          "tempMaxC": 2.6,
-          "tempMinC": -4.8,
+          "date": "2026-12-20",
+          "weatherCode": 73,
+          "weatherLabel": "눈",
+          "tempMaxC": 2.7,
+          "tempMinC": -6.5,
           "apparentMaxC": -1.9,
-          "precipitationMm": 0.0,
-          "precipitationProbabilityPct": 2,
-          "windKph": 11.2,
-          "gustKph": 25.6,
-          "uvIndex": 1.3,
-          "sunrise": "07:37",
-          "sunset": "17:14",
-          "score": 100,
+          "precipitationMm": 5.2,
+          "precipitationProbabilityPct": 65,
+          "windKph": 8.3,
+          "gustKph": 22.3,
+          "uvIndex": 2.1,
+          "sunrise": "07:41",
+          "sunset": "17:17",
+          "score": 62,
           "reasons": [
-            "강수 부담 적음",
+            "비 가능성 높음",
             "바람 무난"
           ],
-          "advice": "적극 추천",
+          "advice": "조건부 추천",
           "safety": {
-            "level": "양호",
-            "levelCode": 0,
+            "level": "경계",
+            "levelCode": 2,
             "flags": [
-              "예보상 큰 위험요소 없음"
+              "젖은 노면 주의"
             ],
             "recommendedStart": "06:30",
-            "sunset": "17:14",
+            "sunset": "17:17",
             "officialCheckRequired": true
           }
         }
@@ -4221,61 +4211,28 @@
       "gpxUrl": null,
       "mapQuery": "삼성산·호암산 연계 서울·안양",
       "verificationDate": null,
-      "bestDay": "2026-12-12",
+      "bestDay": "2026-12-19",
       "bestScore": 100,
       "bestAdvice": "적극 추천",
       "bestReasons": [
         "강수 부담 적음",
-        "바람 무난",
-        "운동하기 좋은 기온"
+        "바람 무난"
       ],
       "weather": [
         {
-          "date": "2026-12-12",
+          "date": "2026-12-19",
           "weatherCode": 3,
           "weatherLabel": "흐림",
-          "tempMaxC": 7.3,
-          "tempMinC": -0.9,
-          "apparentMaxC": 4.4,
+          "tempMaxC": -0.2,
+          "tempMinC": -6.0,
+          "apparentMaxC": -5.0,
           "precipitationMm": 0.0,
-          "precipitationProbabilityPct": 2,
-          "windKph": 8.5,
-          "gustKph": 22.0,
+          "precipitationProbabilityPct": 4,
+          "windKph": 10.5,
+          "gustKph": 29.9,
           "uvIndex": 2.4,
-          "sunrise": "07:36",
-          "sunset": "17:14",
-          "score": 100,
-          "reasons": [
-            "강수 부담 적음",
-            "바람 무난",
-            "운동하기 좋은 기온"
-          ],
-          "advice": "적극 추천",
-          "safety": {
-            "level": "양호",
-            "levelCode": 0,
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ],
-            "recommendedStart": "06:30",
-            "sunset": "17:14",
-            "officialCheckRequired": true
-          }
-        },
-        {
-          "date": "2026-12-13",
-          "weatherCode": 3,
-          "weatherLabel": "흐림",
-          "tempMaxC": 3.5,
-          "tempMinC": -4.0,
-          "apparentMaxC": -0.8,
-          "precipitationMm": 0.0,
-          "precipitationProbabilityPct": 0,
-          "windKph": 10.7,
-          "gustKph": 25.6,
-          "uvIndex": 1.4,
-          "sunrise": "07:37",
-          "sunset": "17:14",
+          "sunrise": "07:41",
+          "sunset": "17:16",
           "score": 100,
           "reasons": [
             "강수 부담 적음",
@@ -4289,7 +4246,40 @@
               "예보상 큰 위험요소 없음"
             ],
             "recommendedStart": "06:30",
-            "sunset": "17:14",
+            "sunset": "17:16",
+            "officialCheckRequired": true
+          }
+        },
+        {
+          "date": "2026-12-20",
+          "weatherCode": 73,
+          "weatherLabel": "눈",
+          "tempMaxC": 3.7,
+          "tempMinC": -5.4,
+          "apparentMaxC": -0.3,
+          "precipitationMm": 5.2,
+          "precipitationProbabilityPct": 67,
+          "windKph": 6.8,
+          "gustKph": 20.5,
+          "uvIndex": 2.1,
+          "sunrise": "07:42",
+          "sunset": "17:17",
+          "score": 49,
+          "reasons": [
+            "비 가능성 높음",
+            "바람 무난",
+            "젖은 암릉 위험"
+          ],
+          "advice": "짧은 대체 코스 권장",
+          "safety": {
+            "level": "위험",
+            "levelCode": 3,
+            "flags": [
+              "젖은 노면 주의",
+              "암릉·바위 미끄럼"
+            ],
+            "recommendedStart": "06:30",
+            "sunset": "17:17",
             "officialCheckRequired": true
           }
         }
@@ -4314,61 +4304,28 @@
       "gpxUrl": null,
       "mapQuery": "남한산성 성곽·검단산 순환 광주·성남",
       "verificationDate": null,
-      "bestDay": "2026-12-12",
+      "bestDay": "2026-12-19",
       "bestScore": 100,
       "bestAdvice": "적극 추천",
       "bestReasons": [
         "강수 부담 적음",
-        "바람 무난",
-        "운동하기 좋은 기온"
+        "바람 무난"
       ],
       "weather": [
         {
-          "date": "2026-12-12",
+          "date": "2026-12-19",
           "weatherCode": 3,
           "weatherLabel": "흐림",
-          "tempMaxC": 7.2,
-          "tempMinC": -1.2,
-          "apparentMaxC": 4.1,
+          "tempMaxC": -0.6,
+          "tempMinC": -6.9,
+          "apparentMaxC": -5.6,
           "precipitationMm": 0.0,
-          "precipitationProbabilityPct": 2,
-          "windKph": 7.4,
-          "gustKph": 22.3,
-          "uvIndex": 2.4,
-          "sunrise": "07:36",
-          "sunset": "17:13",
-          "score": 100,
-          "reasons": [
-            "강수 부담 적음",
-            "바람 무난",
-            "운동하기 좋은 기온"
-          ],
-          "advice": "적극 추천",
-          "safety": {
-            "level": "양호",
-            "levelCode": 0,
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ],
-            "recommendedStart": "06:30",
-            "sunset": "17:13",
-            "officialCheckRequired": true
-          }
-        },
-        {
-          "date": "2026-12-13",
-          "weatherCode": 3,
-          "weatherLabel": "흐림",
-          "tempMaxC": 3.1,
-          "tempMinC": -3.9,
-          "apparentMaxC": -1.5,
-          "precipitationMm": 0.0,
-          "precipitationProbabilityPct": 0,
-          "windKph": 10.7,
-          "gustKph": 25.9,
-          "uvIndex": 1.4,
-          "sunrise": "07:36",
-          "sunset": "17:13",
+          "precipitationProbabilityPct": 4,
+          "windKph": 10.1,
+          "gustKph": 29.9,
+          "uvIndex": 2.3,
+          "sunrise": "07:40",
+          "sunset": "17:15",
           "score": 100,
           "reasons": [
             "강수 부담 적음",
@@ -4382,7 +4339,38 @@
               "예보상 큰 위험요소 없음"
             ],
             "recommendedStart": "06:30",
-            "sunset": "17:13",
+            "sunset": "17:15",
+            "officialCheckRequired": true
+          }
+        },
+        {
+          "date": "2026-12-20",
+          "weatherCode": 73,
+          "weatherLabel": "눈",
+          "tempMaxC": 3.6,
+          "tempMinC": -5.6,
+          "apparentMaxC": -0.9,
+          "precipitationMm": 5.2,
+          "precipitationProbabilityPct": 69,
+          "windKph": 6.2,
+          "gustKph": 19.1,
+          "uvIndex": 2.2,
+          "sunrise": "07:41",
+          "sunset": "17:15",
+          "score": 65,
+          "reasons": [
+            "비 가능성 높음",
+            "바람 무난"
+          ],
+          "advice": "조건부 추천",
+          "safety": {
+            "level": "경계",
+            "levelCode": 2,
+            "flags": [
+              "젖은 노면 주의"
+            ],
+            "recommendedStart": "06:30",
+            "sunset": "17:15",
             "officialCheckRequired": true
           }
         }
@@ -4407,61 +4395,28 @@
       "gpxUrl": null,
       "mapQuery": "바라산·백운산·광교산 연계 의왕·수원",
       "verificationDate": null,
-      "bestDay": "2026-12-12",
+      "bestDay": "2026-12-19",
       "bestScore": 100,
       "bestAdvice": "적극 추천",
       "bestReasons": [
         "강수 부담 적음",
-        "바람 무난",
-        "운동하기 좋은 기온"
+        "바람 무난"
       ],
       "weather": [
         {
-          "date": "2026-12-12",
+          "date": "2026-12-19",
           "weatherCode": 3,
           "weatherLabel": "흐림",
-          "tempMaxC": 8.1,
-          "tempMinC": -0.3,
-          "apparentMaxC": 5.3,
+          "tempMaxC": 0.3,
+          "tempMinC": -5.7,
+          "apparentMaxC": -4.6,
           "precipitationMm": 0.0,
-          "precipitationProbabilityPct": 2,
-          "windKph": 9.6,
-          "gustKph": 21.6,
+          "precipitationProbabilityPct": 7,
+          "windKph": 10.7,
+          "gustKph": 28.8,
           "uvIndex": 2.4,
-          "sunrise": "07:36",
-          "sunset": "17:14",
-          "score": 100,
-          "reasons": [
-            "강수 부담 적음",
-            "바람 무난",
-            "운동하기 좋은 기온"
-          ],
-          "advice": "적극 추천",
-          "safety": {
-            "level": "양호",
-            "levelCode": 0,
-            "flags": [
-              "예보상 큰 위험요소 없음"
-            ],
-            "recommendedStart": "06:00",
-            "sunset": "17:14",
-            "officialCheckRequired": true
-          }
-        },
-        {
-          "date": "2026-12-13",
-          "weatherCode": 3,
-          "weatherLabel": "흐림",
-          "tempMaxC": 4.3,
-          "tempMinC": -3.1,
-          "apparentMaxC": -0.1,
-          "precipitationMm": 0.0,
-          "precipitationProbabilityPct": 2,
-          "windKph": 11.2,
-          "gustKph": 25.6,
-          "uvIndex": 1.3,
-          "sunrise": "07:37",
-          "sunset": "17:14",
+          "sunrise": "07:41",
+          "sunset": "17:16",
           "score": 100,
           "reasons": [
             "강수 부담 적음",
@@ -4475,7 +4430,41 @@
               "예보상 큰 위험요소 없음"
             ],
             "recommendedStart": "06:00",
-            "sunset": "17:14",
+            "sunset": "17:16",
+            "officialCheckRequired": true
+          }
+        },
+        {
+          "date": "2026-12-20",
+          "weatherCode": 73,
+          "weatherLabel": "눈",
+          "tempMaxC": 4.4,
+          "tempMinC": -4.9,
+          "apparentMaxC": -0.1,
+          "precipitationMm": 5.2,
+          "precipitationProbabilityPct": 65,
+          "windKph": 8.3,
+          "gustKph": 22.3,
+          "uvIndex": 2.1,
+          "sunrise": "07:41",
+          "sunset": "17:17",
+          "score": 40,
+          "reasons": [
+            "비 가능성 높음",
+            "바람 무난",
+            "장거리 부담 증가",
+            "젖은 암릉 위험"
+          ],
+          "advice": "짧은 대체 코스 권장",
+          "safety": {
+            "level": "위험",
+            "levelCode": 3,
+            "flags": [
+              "젖은 노면 주의",
+              "암릉·바위 미끄럼"
+            ],
+            "recommendedStart": "06:00",
+            "sunset": "17:17",
             "officialCheckRequired": true
           }
         }
